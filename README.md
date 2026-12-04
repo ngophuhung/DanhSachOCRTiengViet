@@ -1,0 +1,113 @@
+# Danh sách repo OCR / TTS / STT tiếng Việt
+
+Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR, TTS và STT/ASR, được tổng hợp từ bản tin GitHub hằng ngày bắt đầu ngày 24/11/2026.
+
+- **Cập nhật lần cuối:** 04/12/2026
+- **Tổng số:** 64 repo
+
+## Quy ước phân loại
+
+- **OCR**: nhận dạng chữ trong ảnh hoặc tài liệu quét.
+- **TTS**: chuyển chữ thành giọng nói.
+- **STT/ASR**: chuyển giọng nói thành chữ.
+- Mỗi repo chỉ xuất hiện một lần, theo chức năng chính. Repo có nhiều chức năng ngang nhau được xếp vào mục **Kết hợp / đa năng**.
+- Ngày ghi nhận là ngày repo xuất hiện trong bản tin hằng ngày, không nhất thiết là ngày tạo repo.
+
+## Mục lục
+
+- [OCR — Nhận dạng chữ](#ocr) — 17 repo
+- [TTS — Chuyển chữ thành giọng nói](#tts) — 12 repo
+- [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 11 repo
+- [Kết hợp / đa năng](#ket-hop) — 21 repo
+- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 3 repo
+
+<a id="ocr"></a>
+
+## OCR — Nhận dạng chữ
+
+- [duckvhuynh/quickcopy](https://github.com/duckvhuynh/quickcopy) — Live Text OCR tiếng Việt trên Windows, viết bằng Rust. *(Ghi nhận 24/11/2026)*
+- [tsudev-org/tsuscan](https://github.com/tsudev-org/tsuscan) — Quét và OCR tài liệu tiếng Việt ngay trên thiết bị, đồng bộ mã hóa đầu-cuối. *(Ghi nhận 24/11/2026)*
+- [LangTieu/image-extraction-engine](https://github.com/LangTieu/image-extraction-engine) — Động cơ trích xuất hình ảnh dạng mô-đun, gồm OCR và trích bảng tiếng Việt/Anh. *(Ghi nhận 25/11/2026)*
+- [lequoccuong141/VN-InvoiceParser](https://github.com/lequoccuong141/VN-InvoiceParser) — OCR và phân tích hóa đơn điện tử tiếng Việt bằng AI/LLM, xuất Excel. *(Ghi nhận 26/11/2026)*
+- [NguyenVu01/Versakit-OCR-Pipeline](https://github.com/NguyenVu01/Versakit-OCR-Pipeline) — OCR lai Marker trên GPU và Gemini API cho PDF quét tiếng Việt, xuất Markdown/DOCX. *(Ghi nhận 26/11/2026)*
+- [canhhocit/CampusHub-OCR](https://github.com/canhhocit/CampusHub-OCR) — OCR căn cước công dân bằng PaddleOCR và FastAPI. *(Ghi nhận 27/11/2026)*
+- [KhoaJayxie/idp-invoice-extraction](https://github.com/KhoaJayxie/idp-invoice-extraction) — Trích xuất hóa đơn bằng PP-OCRv6 trên CUDA, trích trường thông tin và giao diện người dùng rà soát. *(Ghi nhận 27/11/2026)*
+- [Meg-0911/OCR](https://github.com/Meg-0911/OCR) — Không gian xây dựng ngữ liệu song song Hán Nôm–Quốc ngữ, OCR cả chữ Nôm và chữ Quốc ngữ. *(Ghi nhận 28/11/2026)*
+- [LeTuanAnhHCMUS/Vietnamese-Handwritten-OCR-Fine-Tuning-DeepSeek-OCR](https://github.com/LeTuanAnhHCMUS/Vietnamese-Handwritten-OCR-Fine-Tuning-DeepSeek-OCR) — Tinh chỉnh DeepSeek-OCR bằng LoRA cho chữ viết tay tiếng Việt. *(Ghi nhận 29/11/2026)*
+- [AnhTuan2111/trat-ai](https://github.com/AnhTuan2111/trat-ai) — Đọc văn bản hành chính tiếng Việt, trích số ký hiệu, ngày, trích yếu và người ký; chạy CPU bằng PaddleOCR + VietOCR. *(Ghi nhận 30/11/2026)*
+- [thoaitr/SnippingTool](https://github.com/thoaitr/SnippingTool) — Chụp màn hình Windows, ghi chú, làm mờ, ghim ảnh và OCR tiếng Việt. *(Ghi nhận 30/11/2026)*
+- [batman1m2001-cyber/doc-scan](https://github.com/batman1m2001-cyber/doc-scan) — OCR tài liệu quét tiếng Việt trên CPU bằng PP-OCRv6 + VietOCR trên ONNX Runtime. *(Ghi nhận 01/12/2026)*
+- [philipsgn/vn-invoice-extractor](https://github.com/philipsgn/vn-invoice-extractor) — OCR và trích dữ liệu hóa đơn Việt Nam bằng PaddleOCR + VietOCR. *(Ghi nhận 01/12/2026)*
+- [nguyenduchai/ViePDF](https://github.com/nguyenduchai/ViePDF) — Ứng dụng PDF native cho macOS, OCR trên máy, chú thích, che thông tin và xử lý trang. *(Ghi nhận 02/12/2026)*
+- [NgocMinh000/mineru-vietocr-engine](https://github.com/NgocMinh000/mineru-vietocr-engine) — Động cơ OCR tài liệu tiếng Việt offline, kết hợp pipeline MinerU với bộ nhận dạng VietOCR. *(Ghi nhận 03/12/2026)*
+- [phatnguyen196-solverboiz/paper-tally](https://github.com/phatnguyen196-solverboiz/paper-tally) — Kỹ năng cho AI agent trích hóa đơn tiếng Việt bằng OCR local, xuất JSON có kiểm tra và kèm benchmark. *(Ghi nhận 03/12/2026)*
+- [phatnguyen196-solverboiz/clause-atlas](https://github.com/phatnguyen196-solverboiz/clause-atlas) — Bàn làm việc bằng chứng cho hợp đồng mẫu tiếng Việt: OCR local, truy hồi song ngữ và trích dẫn kiểm chứng theo trang. *(Ghi nhận 03/12/2026)*
+
+<a id="tts"></a>
+
+## TTS — Chuyển chữ thành giọng nói
+
+- [pnnbao97/VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) — TTS tiếng Việt nhân bản giọng tức thì, chạy trên thiết bị, suy luận CPU thời gian thực, âm thanh 48 kHz. *(Ghi nhận 24/11/2026)*
+- [RinNguyens/Parrot-TTS](https://github.com/RinNguyens/Parrot-TTS) — TTS tiếng Việt chạy local, tinh chỉnh từ CosyVoice3. *(Ghi nhận 25/11/2026)*
+- [NguyenSiTrung/VieNeuTTSApp](https://github.com/NguyenSiTrung/VieNeuTTSApp) — Ứng dụng desktop offline dùng VieNeu-TTS v3 Turbo, nhân bản giọng và tạo sách nói từ EPUB. *(Ghi nhận 27/11/2026)*
+- [chim2le44/nghe-doc-tts](https://github.com/chim2le44/nghe-doc-tts) — Ứng dụng Android đọc sách offline bằng Android TTS và VieNeu-TTS v3 Nano. *(Ghi nhận 27/11/2026)*
+- [kanefamily-hamhochoi/vieneu-tts-studio](https://github.com/kanefamily-hamhochoi/vieneu-tts-studio) — Studio VieNeu-TTS 48 kHz, nhân bản giọng zero-shot và tạo podcast nhiều giọng trên web. *(Ghi nhận 28/11/2026)*
+- [nguyenthanhmrt/cit-voice-clone](https://github.com/nguyenthanhmrt/cit-voice-clone) — Nhân bản giọng và TTS tiếng Việt 48 kHz offline/cloud bằng VieNeu-TTS v3 Turbo. *(Ghi nhận 29/11/2026)*
+- [datmt/tiny-voca-vi](https://github.com/datmt/tiny-voca-vi) — TTS giọng miền Bắc siêu nhẹ khoảng 4,5 triệu tham số, 24 kHz, chạy hoàn toàn trong trình duyệt bằng WASM. *(Ghi nhận 30/11/2026)*
+- [Meo-beep/lili-eleven-tts](https://github.com/Meo-beep/lili-eleven-tts) — Backend TTS tiếng Việt dùng ElevenLabs. *(Ghi nhận 01/12/2026)*
+- [tuyenht/GiongViet](https://github.com/tuyenht/GiongViet) — Đọc văn bản tiếng Việt offline bằng VieNeu-TTS, hỗ trợ nguồn tệp, clipboard, URL/Drive và chuẩn hóa văn bản hành chính. *(Ghi nhận 02/12/2026)*
+- [Mikeung/metalio-4plus-firmware](https://github.com/Mikeung/metalio-4plus-firmware) — Firmware mã nguồn mở cho máy đọc sách Metalio E-Ink 4 Plus: giao diện tiếng Việt, EPUB/TXT, TTS và cập nhật OTA. *(Ghi nhận 03/12/2026)*
+- [archi-ai-labs/archi-tts](https://github.com/archi-ai-labs/archi-tts) — TTS tiếng Việt giọng miền Bắc chạy local cho lồng tiếng video qua MCP, dùng giọng VieNeu và nhân bản OmniVoice. *(Ghi nhận 03/12/2026)*
+- [sinhsac/vieneu-studio](https://github.com/sinhsac/vieneu-studio) — Studio giọng nói tiếng Việt tự host: TTS 48 kHz, podcast, sách nói MP3, lồng tiếng theo phụ đề SRT, nhân bản giọng và API tương thích OpenAI TTS. *(Ghi nhận 04/12/2026)*
+
+<a id="stt-asr"></a>
+
+## STT/ASR — Chuyển giọng nói thành chữ
+
+- [kaisye/vietnote-asr](https://github.com/kaisye/vietnote-asr) — ASR tiếng Việt có pha tiếng Anh, streaming trên CPU bằng Zipformer 78M và sherpa-onnx. *(Ghi nhận 25/11/2026)*
+- [gnolnos/Wyoming-Vietnamese-ASR](https://github.com/gnolnos/Wyoming-Vietnamese-ASR) — ASR tiếng Việt qua giao thức Wyoming cho Home Assistant. *(Ghi nhận 27/11/2026)*
+- [protungtq/vietnote-asr-android](https://github.com/protungtq/vietnote-asr-android) — ASR tiếng Việt offline trên Android bằng VietNote-Zipformer-78M và sherpa-onnx. *(Ghi nhận 27/11/2026)*
+- [nguyencanhtrung/asr-studio](https://github.com/nguyencanhtrung/asr-studio) — Trích xuất, phân tích và tóm tắt cuộc họp song ngữ Việt–Anh. *(Ghi nhận 27/11/2026)*
+- [kiettang974/a-sir](https://github.com/kiettang974/a-sir) — STT tiếng Việt trên thiết bị và tạo biên bản họp bằng AI, xuất Word/Excel. *(Ghi nhận 28/11/2026)*
+- [gawgua/minimate-server](https://github.com/gawgua/minimate-server) — Máy chủ FastAPI nhận âm thanh push-to-talk từ ESP32-S3, ASR tiếng Việt bằng Qwen3-ASR và phân loại ý định. *(Ghi nhận 28/11/2026)*
+- [gawgua/minimate-esp32s3-client](https://github.com/gawgua/minimate-esp32s3-client) — Client ESP32-S3 push-to-talk với micro INMP441 và màn hình OLED SSD1306. *(Ghi nhận 28/11/2026)*
+- [FrxshSpamzL2/QUAN-Transcribe](https://github.com/FrxshSpamzL2/QUAN-Transcribe) — ASR tiếng Việt nhanh bằng mô hình CTC trên EmbeddingGemma 2, nhận dạng trong một lần chạy. *(Ghi nhận 01/12/2026)*
+- [nhathoang0110/eliana-asr](https://github.com/nhathoang0110/eliana-asr) — Nhận dạng giọng nói tiếng Việt offline và streaming với cùng một bộ trọng số mô hình. *(Ghi nhận 04/12/2026)*
+- [UncleTien/Vietnamese-English-CodeSwitching-ASR](https://github.com/UncleTien/Vietnamese-English-CodeSwitching-ASR) — Nghiên cứu cải thiện nhận dạng từ khóa tiếng Anh trong lời nói tiếng Việt có chuyển mã ngôn ngữ. *(Ghi nhận 04/12/2026)*
+- [apase95/PhoWhisper-Live](https://github.com/apase95/PhoWhisper-Live) — STT tiếng Việt bằng PhoWhisper-small và CTranslate2, hướng tới streaming thời gian thực. *(Ghi nhận 04/12/2026)*
+
+<a id="ket-hop"></a>
+
+## Kết hợp / đa năng
+
+Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, STT + TTS, xử lý video, lồng tiếng, studio đa năng hoặc AI chạy trên thiết bị.
+
+- [PhamTienThang2510/MangaForge](https://github.com/PhamTienThang2510/MangaForge) — Dịch truyện tranh mã nguồn mở: OCR, xóa chữ gốc, dịch theo ngữ cảnh và chèn chữ tiếng Việt. *(Ghi nhận 25/11/2026)*
+- [Phuc2405/converter](https://github.com/Phuc2405/converter) — OCR PDF/Word tiếng Việt và chép lời video ngay trên thiết bị. *(Ghi nhận 26/11/2026)*
+- [dovanviet04112004/esp-sr](https://github.com/dovanviet04112004/esp-sr) — Chuỗi xử lý giọng nói tiếng Việt trên vi điều khiển ESP32-S3. *(Ghi nhận 26/11/2026)*
+- [anhtahaylove/thanh-am-studio](https://github.com/anhtahaylove/thanh-am-studio) — Studio TTS/STT tiếng Việt chạy local trên Windows bằng Tauri, Rust và React. *(Ghi nhận 26/11/2026)*
+- [Sleepy2608/PDF-Lingua](https://github.com/Sleepy2608/PDF-Lingua) — Trích xuất chữ từ PDF, dịch, tóm tắt và hỏi đáp bằng AI; OCR bằng Tesseract. *(Ghi nhận 27/11/2026)*
+- [bupznguyen/bds-video-generator](https://github.com/bupznguyen/bds-video-generator) — Tự động tạo video ngắn bất động sản 9:16 bằng Remotion, ảnh vệ tinh Esri và VieNeu-TTS offline. *(Ghi nhận 28/11/2026)*
+- [TRANDONGXYZ/ReelRecipeExtractor](https://github.com/TRANDONGXYZ/ReelRecipeExtractor) — Ứng dụng macOS trích nguyên liệu và cách nấu từ video nấu ăn Facebook tiếng Việt bằng nhận dạng giọng nói, OCR và Apple Intelligence. *(Ghi nhận 29/11/2026)*
+- [erjokoi-tech/Media2MD-Studio](https://github.com/erjokoi-tech/Media2MD-Studio) — Chuyển video, audio, tài liệu, PDF quét OCR tiếng Việt và liên kết YouTube/TikTok/Reels sang Markdown/Text. *(Ghi nhận 29/11/2026)*
+- [dinhnguyenminhhoang/comic-video-studio-](https://github.com/dinhnguyenminhhoang/comic-video-studio-) — Ứng dụng desktop Tauri + Rust biến chương truyện tranh thành video thuyết minh YouTube bằng xử lý ảnh local, AI viết kịch bản, TTS và FFmpeg. *(Ghi nhận 29/11/2026)*
+- [HThiuhiu/live-translate](https://github.com/HThiuhiu/live-translate) — Dịch giọng nói tiếng Anh sang tiếng Việt gần thời gian thực trên Windows, chạy local trên CPU. *(Ghi nhận 29/11/2026)*
+- [ngav1491/open-notebook](https://github.com/ngav1491/open-notebook) — Fork Open Notebook với giao diện tiếng Việt, tìm kiếm toàn văn, OCR tiếng Việt, chat RAG và phân quyền MCP. *(Ghi nhận 30/11/2026)*
+- [quanganh208/chatofy](https://github.com/quanganh208/chatofy) — Dịch giọng nói thời gian thực Việt–Anh–Trung và họp video có dịch trực tiếp, tự host trên CPU. *(Ghi nhận 30/11/2026)*
+- [kenzings-ng/VietHoaTruyen](https://github.com/kenzings-ng/VietHoaTruyen) — Việt hóa truyện tranh trên Windows: tải từ liên kết/PDF, OCR, dịch bằng Gemini và dán chữ lên tranh. *(Ghi nhận 01/12/2026)*
+- [namtit2932k/dubtool](https://github.com/namtit2932k/dubtool) — Lồng tiếng và tạo phụ đề video đa ngôn ngữ sang tiếng Việt trên Windows, ASR/TTS offline. *(Ghi nhận 01/12/2026)*
+- [HuuThang0512/vidub](https://github.com/HuuThang0512/vidub) — Tạo phụ đề và lồng tiếng video tiếng Việt bằng Whisper, Gemini và VieNeu/Edge TTS. *(Ghi nhận 01/12/2026)*
+- [hanssamapro/antigravity-video-translate](https://github.com/hanssamapro/antigravity-video-translate) — Kỹ năng dịch video cho Antigravity: faster-whisper tạo phụ đề, dịch Trung–Việt, che phụ đề gốc và lồng tiếng Edge-TTS. *(Ghi nhận 02/12/2026)*
+- [ducdinh-codehub/rn-easy-ai](https://github.com/ducdinh-codehub/rn-easy-ai) — AI trên thiết bị cho React Native: TTS tiếng Việt, xác minh giọng nói, OCR tiếng Việt và suy luận ONNX offline. *(Ghi nhận 02/12/2026)*
+- [leesanhoon/game-vietnamese-narrator](https://github.com/leesanhoon/game-vietnamese-narrator) — Đọc phụ đề tiếng Việt trong game thành giọng nói, offline trên GPU với độ trễ thấp. *(Ghi nhận 03/12/2026)*
+- [phatnguyen196-solverboiz/tabletalk-vi](https://github.com/phatnguyen196-solverboiz/tabletalk-vi) — Đặt bàn bằng giọng nói tiếng Việt, cho phép ngắt lời, dùng Vosk STT streaming và Piper TTS local. *(Ghi nhận 03/12/2026)*
+- [tranngocduvnvp/yt-dubbing](https://github.com/tranngocduvnvp/yt-dubbing) — Tự động lồng tiếng YouTube từ tiếng Anh sang tiếng Việt, canh từng câu theo vị trí trong video và xuất phụ đề song ngữ. *(Ghi nhận 03/12/2026)*
+- [KL-GreenCrab/AI-Video-Studio](https://github.com/KL-GreenCrab/AI-Video-Studio) — Ứng dụng desktop tăng cường video, tải Douyin, nhận dạng giọng nói Trung/Anh, OCR và dịch phụ đề sang tiếng Việt. *(Ghi nhận 04/12/2026)*
+
+<a id="benchmark"></a>
+
+## Benchmark, nghiên cứu và tài nguyên hỗ trợ
+
+- [pnnbao97/sea-g2p](https://github.com/pnnbao97/sea-g2p) — Chuyển chữ thành âm vị nhanh cho các ngôn ngữ Đông Nam Á, gồm tiếng Việt; viết bằng Rust. *(Ghi nhận 27/11/2026)*
+- [reallyyy/ViRegional-ASR-Bench](https://github.com/reallyyy/ViRegional-ASR-Bench) — Benchmark ASR tiếng Việt theo vùng Bắc/Trung/Nam, đo tỷ lệ từ nhận sai trên bộ dữ liệu ViMD. *(Ghi nhận 02/12/2026)*
+- [nhathoang0110/vi-asr-bench](https://github.com/nhathoang0110/vi-asr-bench) — Bộ khung đánh giá tái lập được cho ASR tiếng Việt với 14 bộ kiểm thử và 28 hệ thống được chạy lại. *(Ghi nhận 04/12/2026)*
