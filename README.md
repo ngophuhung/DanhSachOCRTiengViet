@@ -2,8 +2,8 @@
 
 Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR, TTS và STT/ASR, được tổng hợp từ bản tin GitHub hằng ngày bắt đầu ngày 24/11/2026.
 
-- **Cập nhật lần cuối:** 04/12/2026
-- **Tổng số:** 64 repo
+- **Cập nhật lần cuối:** 05/12/2026
+- **Tổng số:** 68 repo
 
 ## Quy ước phân loại
 
@@ -15,10 +15,10 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 ## Mục lục
 
-- [OCR — Nhận dạng chữ](#ocr) — 17 repo
-- [TTS — Chuyển chữ thành giọng nói](#tts) — 12 repo
+- [OCR — Nhận dạng chữ](#ocr) — 18 repo
+- [TTS — Chuyển chữ thành giọng nói](#tts) — 14 repo
 - [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 11 repo
-- [Kết hợp / đa năng](#ket-hop) — 21 repo
+- [Kết hợp / đa năng](#ket-hop) — 22 repo
 - [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 3 repo
 
 <a id="ocr"></a>
@@ -43,6 +43,7 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [phatnguyen196-solverboiz/paper-tally](https://github.com/phatnguyen196-solverboiz/paper-tally) — Kỹ năng cho AI agent trích hóa đơn tiếng Việt bằng OCR local, xuất JSON có kiểm tra và kèm benchmark. *(Ghi nhận 03/12/2026)*
 - [phatnguyen196-solverboiz/clause-atlas](https://github.com/phatnguyen196-solverboiz/clause-atlas) — Bàn làm việc bằng chứng cho hợp đồng mẫu tiếng Việt: OCR local, truy hồi song ngữ và trích dẫn kiểm chứng theo trang. *(Ghi nhận 03/12/2026)*
 
+- [khanhnqgiakhang-bot/pdf-sang-word](https://github.com/khanhnqgiakhang-bot/pdf-sang-word) — Chuyển PDF sang Word, gồm PDF quét bằng OCR Tesseract, có tự động cập nhật. *(Ghi nhận 05/12/2026)*
 <a id="tts"></a>
 
 ## TTS — Chuyển chữ thành giọng nói
@@ -60,6 +61,8 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [archi-ai-labs/archi-tts](https://github.com/archi-ai-labs/archi-tts) — TTS tiếng Việt giọng miền Bắc chạy local cho lồng tiếng video qua MCP, dùng giọng VieNeu và nhân bản OmniVoice. *(Ghi nhận 03/12/2026)*
 - [sinhsac/vieneu-studio](https://github.com/sinhsac/vieneu-studio) — Studio giọng nói tiếng Việt tự host: TTS 48 kHz, podcast, sách nói MP3, lồng tiếng theo phụ đề SRT, nhân bản giọng và API tương thích OpenAI TTS. *(Ghi nhận 04/12/2026)*
 
+- [webdev-toanpham/vieneu-tts-web](https://github.com/webdev-toanpham/vieneu-tts-web) — TTS tiếng Việt chạy hoàn toàn trong trình duyệt bằng ONNX Runtime Web/WebAssembly, không cần máy chủ hay Python. *(Ghi nhận 05/12/2026)*
+- [HoaPham98/Onas-Audio](https://github.com/HoaPham98/Onas-Audio) — Ứng dụng đọc sách nói tiếng Việt/Anh offline trên thiết bị bằng VieNeu-TTS v3 Turbo, viết bằng Flutter và Rust. *(Ghi nhận 05/12/2026)*
 <a id="stt-asr"></a>
 
 ## STT/ASR — Chuyển giọng nói thành chữ
@@ -104,6 +107,7 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [tranngocduvnvp/yt-dubbing](https://github.com/tranngocduvnvp/yt-dubbing) — Tự động lồng tiếng YouTube từ tiếng Anh sang tiếng Việt, canh từng câu theo vị trí trong video và xuất phụ đề song ngữ. *(Ghi nhận 03/12/2026)*
 - [KL-GreenCrab/AI-Video-Studio](https://github.com/KL-GreenCrab/AI-Video-Studio) — Ứng dụng desktop tăng cường video, tải Douyin, nhận dạng giọng nói Trung/Anh, OCR và dịch phụ đề sang tiếng Việt. *(Ghi nhận 04/12/2026)*
 
+- [truongbang/MotionFly](https://github.com/truongbang/MotionFly) — Plugin Claude Code làm video tiếng Việt trọn gói: kịch bản, giọng VieNeu, nhạc nền, dựng hình bằng code và phụ đề. *(Ghi nhận 05/12/2026)*
 <a id="benchmark"></a>
 
 ## Benchmark, nghiên cứu và tài nguyên hỗ trợ
