@@ -2,8 +2,8 @@
 
 Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR, TTS và STT/ASR, được tổng hợp từ bản tin GitHub hằng ngày bắt đầu ngày 24/11/2026.
 
-- **Cập nhật lần cuối:** 05/12/2026
-- **Tổng số:** 68 repo
+- **Cập nhật lần cuối:** 06/12/2026
+- **Tổng số:** 75 repo
 
 ## Quy ước phân loại
 
@@ -15,11 +15,11 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 ## Mục lục
 
-- [OCR — Nhận dạng chữ](#ocr) — 18 repo
-- [TTS — Chuyển chữ thành giọng nói](#tts) — 14 repo
+- [OCR — Nhận dạng chữ](#ocr) — 20 repo
+- [TTS — Chuyển chữ thành giọng nói](#tts) — 17 repo
 - [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 11 repo
-- [Kết hợp / đa năng](#ket-hop) — 22 repo
-- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 3 repo
+- [Kết hợp / đa năng](#ket-hop) — 23 repo
+- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 4 repo
 
 <a id="ocr"></a>
 
@@ -44,6 +44,8 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [phatnguyen196-solverboiz/clause-atlas](https://github.com/phatnguyen196-solverboiz/clause-atlas) — Bàn làm việc bằng chứng cho hợp đồng mẫu tiếng Việt: OCR local, truy hồi song ngữ và trích dẫn kiểm chứng theo trang. *(Ghi nhận 03/12/2026)*
 
 - [khanhnqgiakhang-bot/pdf-sang-word](https://github.com/khanhnqgiakhang-bot/pdf-sang-word) — Chuyển PDF sang Word, gồm PDF quét bằng OCR Tesseract, có tự động cập nhật. *(Ghi nhận 05/12/2026)*
+- [nguyenluunhatminh02/OpenDocAI](https://github.com/nguyenluunhatminh02/OpenDocAI) — Động cơ xử lý tài liệu tự host: PDF/ảnh thành đầu ra có cấu trúc, truy vết được, kèm benchmark OCR ưu tiên tiếng Việt. *(Ghi nhận 06/12/2026)*
+- [Nuiiie/hoadon2sheet](https://github.com/Nuiiie/hoadon2sheet) — Chuyển hóa đơn PDF/ảnh sang Excel chạy local, có kiểm tra dữ liệu và bước người dùng rà soát. *(Ghi nhận 06/12/2026)*
 <a id="tts"></a>
 
 ## TTS — Chuyển chữ thành giọng nói
@@ -63,6 +65,9 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 - [webdev-toanpham/vieneu-tts-web](https://github.com/webdev-toanpham/vieneu-tts-web) — TTS tiếng Việt chạy hoàn toàn trong trình duyệt bằng ONNX Runtime Web/WebAssembly, không cần máy chủ hay Python. *(Ghi nhận 05/12/2026)*
 - [HoaPham98/Onas-Audio](https://github.com/HoaPham98/Onas-Audio) — Ứng dụng đọc sách nói tiếng Việt/Anh offline trên thiết bị bằng VieNeu-TTS v3 Turbo, viết bằng Flutter và Rust. *(Ghi nhận 05/12/2026)*
+- [kuteo-git/vieneu-server](https://github.com/kuteo-git/vieneu-server) — Máy chủ TTS tiếng Việt dùng VieNeu-TTS, phơi qua API âm thanh tương thích OpenAI. *(Ghi nhận 06/12/2026)*
+- [sswizzz/SpeakVie](https://github.com/sswizzz/SpeakVie) — Ứng dụng desktop TTS tiếng Việt offline 100%, nhân bản giọng và lồng tiếng theo phụ đề SRT bằng VieNeu-TTS, viết bằng Rust và Python. *(Ghi nhận 06/12/2026)*
+- [traxanhnet6/doc-van-ban-mobile](https://github.com/traxanhnet6/doc-van-ban-mobile) — Phần mềm đọc văn bản offline nhiều giọng trên di động bằng VieNeu-TTS. *(Ghi nhận 06/12/2026)*
 <a id="stt-asr"></a>
 
 ## STT/ASR — Chuyển giọng nói thành chữ
@@ -108,6 +113,7 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [KL-GreenCrab/AI-Video-Studio](https://github.com/KL-GreenCrab/AI-Video-Studio) — Ứng dụng desktop tăng cường video, tải Douyin, nhận dạng giọng nói Trung/Anh, OCR và dịch phụ đề sang tiếng Việt. *(Ghi nhận 04/12/2026)*
 
 - [truongbang/MotionFly](https://github.com/truongbang/MotionFly) — Plugin Claude Code làm video tiếng Việt trọn gói: kịch bản, giọng VieNeu, nhạc nền, dựng hình bằng code và phụ đề. *(Ghi nhận 05/12/2026)*
+- [quynhneo/pdf_to_audio_book](https://github.com/quynhneo/pdf_to_audio_book) — Chuyển sách PDF, kể cả bản quét qua OCR, thành sách nói MP3 chia theo chương bằng giọng thần kinh tiếng Việt và tiếng Anh. *(Ghi nhận 06/12/2026)*
 <a id="benchmark"></a>
 
 ## Benchmark, nghiên cứu và tài nguyên hỗ trợ
@@ -115,3 +121,4 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [pnnbao97/sea-g2p](https://github.com/pnnbao97/sea-g2p) — Chuyển chữ thành âm vị nhanh cho các ngôn ngữ Đông Nam Á, gồm tiếng Việt; viết bằng Rust. *(Ghi nhận 27/11/2026)*
 - [reallyyy/ViRegional-ASR-Bench](https://github.com/reallyyy/ViRegional-ASR-Bench) — Benchmark ASR tiếng Việt theo vùng Bắc/Trung/Nam, đo tỷ lệ từ nhận sai trên bộ dữ liệu ViMD. *(Ghi nhận 02/12/2026)*
 - [nhathoang0110/vi-asr-bench](https://github.com/nhathoang0110/vi-asr-bench) — Bộ khung đánh giá tái lập được cho ASR tiếng Việt với 14 bộ kiểm thử và 28 hệ thống được chạy lại. *(Ghi nhận 04/12/2026)*
+- [ductruongvu23/ghi-giang-models](https://github.com/ductruongvu23/ghi-giang-models) — Mô hình PhoWhisper của VinAI chuyển sang định dạng ggml q5_1 cho whisper.cpp. *(Ghi nhận 06/12/2026)*
