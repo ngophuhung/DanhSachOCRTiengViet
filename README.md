@@ -2,8 +2,8 @@
 
 Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR, TTS và STT/ASR, được tổng hợp từ bản tin GitHub hằng ngày bắt đầu ngày 24/11/2026.
 
-- **Cập nhật lần cuối:** 06/12/2026
-- **Tổng số:** 75 repo
+- **Cập nhật lần cuối:** 07/12/2026
+- **Tổng số:** 81 repo
 
 ## Quy ước phân loại
 
@@ -15,10 +15,10 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 ## Mục lục
 
-- [OCR — Nhận dạng chữ](#ocr) — 20 repo
-- [TTS — Chuyển chữ thành giọng nói](#tts) — 17 repo
-- [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 11 repo
-- [Kết hợp / đa năng](#ket-hop) — 23 repo
+- [OCR — Nhận dạng chữ](#ocr) — 21 repo
+- [TTS — Chuyển chữ thành giọng nói](#tts) — 19 repo
+- [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 12 repo
+- [Kết hợp / đa năng](#ket-hop) — 25 repo
 - [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 4 repo
 
 <a id="ocr"></a>
@@ -46,6 +46,7 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [khanhnqgiakhang-bot/pdf-sang-word](https://github.com/khanhnqgiakhang-bot/pdf-sang-word) — Chuyển PDF sang Word, gồm PDF quét bằng OCR Tesseract, có tự động cập nhật. *(Ghi nhận 05/12/2026)*
 - [nguyenluunhatminh02/OpenDocAI](https://github.com/nguyenluunhatminh02/OpenDocAI) — Động cơ xử lý tài liệu tự host: PDF/ảnh thành đầu ra có cấu trúc, truy vết được, kèm benchmark OCR ưu tiên tiếng Việt. *(Ghi nhận 06/12/2026)*
 - [Nuiiie/hoadon2sheet](https://github.com/Nuiiie/hoadon2sheet) — Chuyển hóa đơn PDF/ảnh sang Excel chạy local, có kiểm tra dữ liệu và bước người dùng rà soát. *(Ghi nhận 06/12/2026)*
+- [ndkhoa0704/ocr-pipeline](https://github.com/ndkhoa0704/ocr-pipeline) — Ứng dụng web OCR tiếng Việt: máy chủ Bun + TypeScript có giới hạn tần suất, Tesseract (vie) và VietOCR, đóng gói Docker. *(Ghi nhận 07/12/2026)*
 <a id="tts"></a>
 
 ## TTS — Chuyển chữ thành giọng nói
@@ -68,6 +69,8 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [kuteo-git/vieneu-server](https://github.com/kuteo-git/vieneu-server) — Máy chủ TTS tiếng Việt dùng VieNeu-TTS, phơi qua API âm thanh tương thích OpenAI. *(Ghi nhận 06/12/2026)*
 - [sswizzz/SpeakVie](https://github.com/sswizzz/SpeakVie) — Ứng dụng desktop TTS tiếng Việt offline 100%, nhân bản giọng và lồng tiếng theo phụ đề SRT bằng VieNeu-TTS, viết bằng Rust và Python. *(Ghi nhận 06/12/2026)*
 - [traxanhnet6/doc-van-ban-mobile](https://github.com/traxanhnet6/doc-van-ban-mobile) — Phần mềm đọc văn bản offline nhiều giọng trên di động bằng VieNeu-TTS. *(Ghi nhận 06/12/2026)*
+- [uranium89/azure-tts-agent](https://github.com/uranium89/azure-tts-agent) — TTS Azure cho AI agent: thư viện, CLI và máy chủ MCP, hỗ trợ tiếng Việt và tiếng Anh. *(Ghi nhận 07/12/2026)*
+- [klmlt2008khang-hash/vnNaturalVoiceStudio](https://github.com/klmlt2008khang-hash/vnNaturalVoiceStudio) — TTS 25 giọng tiếng Việt tự nhiên nhiều vùng miền, tiện ích bổ sung cho trình đọc màn hình NVDA. *(Ghi nhận 07/12/2026)*
 <a id="stt-asr"></a>
 
 ## STT/ASR — Chuyển giọng nói thành chữ
@@ -84,6 +87,7 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [UncleTien/Vietnamese-English-CodeSwitching-ASR](https://github.com/UncleTien/Vietnamese-English-CodeSwitching-ASR) — Nghiên cứu cải thiện nhận dạng từ khóa tiếng Anh trong lời nói tiếng Việt có chuyển mã ngôn ngữ. *(Ghi nhận 04/12/2026)*
 - [apase95/PhoWhisper-Live](https://github.com/apase95/PhoWhisper-Live) — STT tiếng Việt bằng PhoWhisper-small và CTranslate2, hướng tới streaming thời gian thực. *(Ghi nhận 04/12/2026)*
 
+- [NgocMinh000/stt-ensemble](https://github.com/NgocMinh000/stt-ensemble) — STT tiếng Việt kết hợp nhiều mô hình: Cohere Transcribe, Gipformer và Pyannote. *(Ghi nhận 07/12/2026)*
 <a id="ket-hop"></a>
 
 ## Kết hợp / đa năng
@@ -114,6 +118,8 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 
 - [truongbang/MotionFly](https://github.com/truongbang/MotionFly) — Plugin Claude Code làm video tiếng Việt trọn gói: kịch bản, giọng VieNeu, nhạc nền, dựng hình bằng code và phụ đề. *(Ghi nhận 05/12/2026)*
 - [quynhneo/pdf_to_audio_book](https://github.com/quynhneo/pdf_to_audio_book) — Chuyển sách PDF, kể cả bản quét qua OCR, thành sách nói MP3 chia theo chương bằng giọng thần kinh tiếng Việt và tiếng Anh. *(Ghi nhận 06/12/2026)*
+- [Wangamrt/LabelWise](https://github.com/Wangamrt/LabelWise) — Hỏi đáp nhãn thực phẩm đa phương thức bằng RAG có trích dẫn kiểm chứng (CLIP, BLIP, OCR, FLAN-T5), tiếng Việt và tiếng Anh. *(Ghi nhận 07/12/2026)*
+- [rakusvn-tttuan/viet-voice](https://github.com/rakusvn-tttuan/viet-voice) — Giọng nói tiếng Việt tự host kết hợp TTS và STT. *(Ghi nhận 07/12/2026)*
 <a id="benchmark"></a>
 
 ## Benchmark, nghiên cứu và tài nguyên hỗ trợ
