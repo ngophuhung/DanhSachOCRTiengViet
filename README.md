@@ -2,8 +2,8 @@
 
 Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR, TTS và STT/ASR, được tổng hợp từ bản tin GitHub hằng ngày bắt đầu ngày 24/11/2026.
 
-- **Cập nhật lần cuối:** 08/12/2026
-- **Tổng số:** 88 repo
+- **Cập nhật lần cuối:** 09/12/2026
+- **Tổng số:** 95 repo
 
 ## Quy ước phân loại
 
@@ -15,10 +15,10 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 ## Mục lục
 
-- [OCR — Nhận dạng chữ](#ocr) — 22 repo
-- [TTS — Chuyển chữ thành giọng nói](#tts) — 21 repo
-- [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 13 repo
-- [Kết hợp / đa năng](#ket-hop) — 28 repo
+- [OCR — Nhận dạng chữ](#ocr) — 23 repo
+- [TTS — Chuyển chữ thành giọng nói](#tts) — 22 repo
+- [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 15 repo
+- [Kết hợp / đa năng](#ket-hop) — 31 repo
 - [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 4 repo
 
 <a id="ocr"></a>
@@ -48,6 +48,7 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [Nuiiie/hoadon2sheet](https://github.com/Nuiiie/hoadon2sheet) — Chuyển hóa đơn PDF/ảnh sang Excel chạy local, có kiểm tra dữ liệu và bước người dùng rà soát. *(Ghi nhận 06/12/2026)*
 - [ndkhoa0704/ocr-pipeline](https://github.com/ndkhoa0704/ocr-pipeline) — Ứng dụng web OCR tiếng Việt: máy chủ Bun + TypeScript có giới hạn tần suất, Tesseract (vie) và VietOCR, đóng gói Docker. *(Ghi nhận 07/12/2026)*
 - [nhutruong-struct/struct-pdf-to-word](https://github.com/nhutruong-struct/struct-pdf-to-word) — Plugin cho Claude Code/Codex chuyển PDF thành Word chuẩn, giữ nguyên nội dung, công thức và bảng thật, có kiểm tra tự động và rà soát độc lập; gắn chủ đề OCR/TCVN tiếng Việt. *(Ghi nhận 08/12/2026)*
+- [devops-king-max/docflow](https://github.com/devops-king-max/docflow) — Kiểm tra hồ sơ tự động bằng OCR PaddleOCR + VietOCR kết hợp AI qua OpenCode Go. *(Ghi nhận 09/12/2026)*
 <a id="tts"></a>
 
 ## TTS — Chuyển chữ thành giọng nói
@@ -74,6 +75,7 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [klmlt2008khang-hash/vnNaturalVoiceStudio](https://github.com/klmlt2008khang-hash/vnNaturalVoiceStudio) — TTS 25 giọng tiếng Việt tự nhiên nhiều vùng miền, tiện ích bổ sung cho trình đọc màn hình NVDA. *(Ghi nhận 07/12/2026)*
 - [rubykachu/agent-real-talk](https://github.com/rubykachu/agent-real-talk) — Đạo diễn giọng nói local cho podcast/truyện/thuyết minh: đưa kịch bản cho agent, nhận audio như người thật nói; tiếng Việt bằng VieNeu-TTS và 10 ngôn ngữ khác bằng Qwen3-TTS. *(Ghi nhận 08/12/2026)*
 - [DEHA-GLOBAL-PTE-LTD/sonasi-vietnamese-tts](https://github.com/DEHA-GLOBAL-PTE-LTD/sonasi-vietnamese-tts) — TTS tiếng Việt chạy trên thiết bị cho nền tảng Apple, viết bằng Swift. *(Ghi nhận 08/12/2026)*
+- [tuannhh/vieneu-studio](https://github.com/tuannhh/vieneu-studio) — MISA Voice Studio: ứng dụng đọc văn bản tiếng Việt và nhân bản giọng chạy trên Windows, phát triển trên nền VieNeu-TTS. *(Ghi nhận 09/12/2026)*
 <a id="stt-asr"></a>
 
 ## STT/ASR — Chuyển giọng nói thành chữ
@@ -92,6 +94,8 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 - [NgocMinh000/stt-ensemble](https://github.com/NgocMinh000/stt-ensemble) — STT tiếng Việt kết hợp nhiều mô hình: Cohere Transcribe, Gipformer và Pyannote. *(Ghi nhận 07/12/2026)*
 - [trinhhgiang/VieAccentASR-KD](https://github.com/trinhhgiang/VieAccentASR-KD) — Chưng cất tri thức bền vững theo nhóm cho ASR tiếng Việt đa phương ngữ, dùng wav2vec2 + CTC-DRO. *(Ghi nhận 08/12/2026)*
+- [webdev-toanpham/whisper-web](https://github.com/webdev-toanpham/whisper-web) — Nhận dạng giọng nói tiếng Việt ngay trong trình duyệt bằng PhoWhisper-small của VinAI, tinh chỉnh trên 844 giờ tiếng Việt. *(Ghi nhận 09/12/2026)*
+- [minhtilab/voicenote](https://github.com/minhtilab/voicenote) — Ghi chú dán và quản lý việc siêu nhẹ trên Windows (khoảng 26 MB RAM), có đọc chính tả tiếng Việt. *(Ghi nhận 09/12/2026)*
 <a id="ket-hop"></a>
 
 ## Kết hợp / đa năng
@@ -127,6 +131,9 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [kietnguyen-0902/vi-pdf-summarizer](https://github.com/kietnguyen-0902/vi-pdf-summarizer) — Tóm tắt PDF/ảnh tài liệu tiếng Việt đầu-cuối bằng Smart OCR Router (Qwen2.5-VL-3B), Qwen2.5-7B-Instruct và lớp kiểm chứng sự thật 3 tầng. *(Ghi nhận 08/12/2026)*
 - [oocsng/context-that-remembers](https://github.com/oocsng/context-that-remembers) — Dịch manga Nhật sang tiếng Việt, theo dõi ai xưng hô với ai qua các trang và hồi tưởng; có OCR. *(Ghi nhận 08/12/2026)*
 - [tlphaphach/loop-talr](https://github.com/tlphaphach/loop-talr) — Quy trình 3 bước chi phí 0 cho nhà sáng tạo Việt: sinh truyện bằng AI miễn phí, tổng hợp thuyết minh TTS tiếng Việt, ghép với video nền lặp. *(Ghi nhận 08/12/2026)*
+- [moch1oka/PDFTranslator](https://github.com/moch1oka/PDFTranslator) — Dịch PDF theo cách BallonsTranslator: phát hiện chữ, OCR, xóa chữ gốc, dịch, xếp chữ và vẽ lại, mặc định Anh sang Việt. *(Ghi nhận 09/12/2026)*
+- [ductruongvu23/video-remake-vi](https://github.com/ductruongvu23/video-remake-vi) — Dựng lại video thành bản tiếng Việt: chép lời, viết lại giữ ý, giọng VieNeu-TTS và đồ họa chuyển động; kỹ năng cho Claude Code/Codex. *(Ghi nhận 09/12/2026)*
+- [minhtilab/esp32-firmware](https://github.com/minhtilab/esp32-firmware) — Firmware ESP32-S3 cho giọng nói AI và IoT: STT/TTS tiếng Việt, âm thanh hai codec và cập nhật qua mạng. *(Ghi nhận 09/12/2026)*
 <a id="benchmark"></a>
 
 ## Benchmark, nghiên cứu và tài nguyên hỗ trợ
