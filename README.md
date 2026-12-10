@@ -2,8 +2,8 @@
 
 Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR, TTS và STT/ASR, được tổng hợp từ bản tin GitHub hằng ngày bắt đầu ngày 24/11/2026.
 
-- **Cập nhật lần cuối:** 09/12/2026
-- **Tổng số:** 95 repo
+- **Cập nhật lần cuối:** 10/12/2026
+- **Tổng số:** 101 repo
 
 ## Quy ước phân loại
 
@@ -15,10 +15,10 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 ## Mục lục
 
-- [OCR — Nhận dạng chữ](#ocr) — 23 repo
-- [TTS — Chuyển chữ thành giọng nói](#tts) — 22 repo
+- [OCR — Nhận dạng chữ](#ocr) — 25 repo
+- [TTS — Chuyển chữ thành giọng nói](#tts) — 23 repo
 - [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 15 repo
-- [Kết hợp / đa năng](#ket-hop) — 31 repo
+- [Kết hợp / đa năng](#ket-hop) — 34 repo
 - [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 4 repo
 
 <a id="ocr"></a>
@@ -49,6 +49,8 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [ndkhoa0704/ocr-pipeline](https://github.com/ndkhoa0704/ocr-pipeline) — Ứng dụng web OCR tiếng Việt: máy chủ Bun + TypeScript có giới hạn tần suất, Tesseract (vie) và VietOCR, đóng gói Docker. *(Ghi nhận 07/12/2026)*
 - [nhutruong-struct/struct-pdf-to-word](https://github.com/nhutruong-struct/struct-pdf-to-word) — Plugin cho Claude Code/Codex chuyển PDF thành Word chuẩn, giữ nguyên nội dung, công thức và bảng thật, có kiểm tra tự động và rà soát độc lập; gắn chủ đề OCR/TCVN tiếng Việt. *(Ghi nhận 08/12/2026)*
 - [devops-king-max/docflow](https://github.com/devops-king-max/docflow) — Kiểm tra hồ sơ tự động bằng OCR PaddleOCR + VietOCR kết hợp AI qua OpenCode Go. *(Ghi nhận 09/12/2026)*
+- [dopaminemeocam/FinSightAI](https://github.com/dopaminemeocam/FinSightAI) — Pipeline trích xuất báo cáo tài chính tiếng Việt bằng OCR, nhận dạng cấu trúc bảng và hậu xử lý bằng LLM thành dữ liệu có cấu trúc. *(Ghi nhận 10/12/2026)*
+- [NhanHuy07/ocr-hoa-don](https://github.com/NhanHuy07/ocr-hoa-don) — OCR hóa đơn bán lẻ tiếng Việt bằng Streamlit và Tesseract. *(Ghi nhận 10/12/2026)*
 <a id="tts"></a>
 
 ## TTS — Chuyển chữ thành giọng nói
@@ -76,6 +78,7 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [rubykachu/agent-real-talk](https://github.com/rubykachu/agent-real-talk) — Đạo diễn giọng nói local cho podcast/truyện/thuyết minh: đưa kịch bản cho agent, nhận audio như người thật nói; tiếng Việt bằng VieNeu-TTS và 10 ngôn ngữ khác bằng Qwen3-TTS. *(Ghi nhận 08/12/2026)*
 - [DEHA-GLOBAL-PTE-LTD/sonasi-vietnamese-tts](https://github.com/DEHA-GLOBAL-PTE-LTD/sonasi-vietnamese-tts) — TTS tiếng Việt chạy trên thiết bị cho nền tảng Apple, viết bằng Swift. *(Ghi nhận 08/12/2026)*
 - [tuannhh/vieneu-studio](https://github.com/tuannhh/vieneu-studio) — MISA Voice Studio: ứng dụng đọc văn bản tiếng Việt và nhân bản giọng chạy trên Windows, phát triển trên nền VieNeu-TTS. *(Ghi nhận 09/12/2026)*
+- [totoro-light/tts-service](https://github.com/totoro-light/tts-service) — Dịch vụ TTS chạy local tương thích OpenAI, dùng Kokoro, Piper và VieNeu cho tiếng Anh, Nhật và Việt, có phát trực tuyến. *(Ghi nhận 10/12/2026)*
 <a id="stt-asr"></a>
 
 ## STT/ASR — Chuyển giọng nói thành chữ
@@ -134,6 +137,9 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [moch1oka/PDFTranslator](https://github.com/moch1oka/PDFTranslator) — Dịch PDF theo cách BallonsTranslator: phát hiện chữ, OCR, xóa chữ gốc, dịch, xếp chữ và vẽ lại, mặc định Anh sang Việt. *(Ghi nhận 09/12/2026)*
 - [ductruongvu23/video-remake-vi](https://github.com/ductruongvu23/video-remake-vi) — Dựng lại video thành bản tiếng Việt: chép lời, viết lại giữ ý, giọng VieNeu-TTS và đồ họa chuyển động; kỹ năng cho Claude Code/Codex. *(Ghi nhận 09/12/2026)*
 - [minhtilab/esp32-firmware](https://github.com/minhtilab/esp32-firmware) — Firmware ESP32-S3 cho giọng nói AI và IoT: STT/TTS tiếng Việt, âm thanh hai codec và cập nhật qua mạng. *(Ghi nhận 09/12/2026)*
+- [nihs-labs/flash-trans-ai](https://github.com/nihs-labs/flash-trans-ai) — Dịch màn hình thời gian thực Việt/Anh/Nhật, OCR và dịch chạy hoàn toàn offline trên CPU. *(Ghi nhận 10/12/2026)*
+- [luongvancong/video-vietsub](https://github.com/luongvancong/video-vietsub) — Biến video thành bản thuyết minh tiếng Việt kèm phụ đề mềm, dùng whisper.cpp, DeepSeek và TTS. *(Ghi nhận 10/12/2026)*
+- [williamdomm/live-translator](https://github.com/williamdomm/live-translator) — Dịch phim trên thiết bị, ưu tiên riêng tư: nhận dạng giọng nói Whisper/Cohere, dịch bằng LLM local và TTS thần kinh thành phụ đề/lồng tiếng thời gian thực. *(Ghi nhận 10/12/2026)*
 <a id="benchmark"></a>
 
 ## Benchmark, nghiên cứu và tài nguyên hỗ trợ
