@@ -2,8 +2,8 @@
 
 Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR, TTS và STT/ASR, được tổng hợp từ bản tin GitHub hằng ngày bắt đầu ngày 24/11/2026.
 
-- **Cập nhật lần cuối:** 10/12/2026
-- **Tổng số:** 101 repo
+- **Cập nhật lần cuối:** 11/12/2026
+- **Tổng số:** 108 repo
 
 ## Quy ước phân loại
 
@@ -15,11 +15,11 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 ## Mục lục
 
-- [OCR — Nhận dạng chữ](#ocr) — 25 repo
-- [TTS — Chuyển chữ thành giọng nói](#tts) — 23 repo
-- [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 15 repo
-- [Kết hợp / đa năng](#ket-hop) — 34 repo
-- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 4 repo
+- [OCR — Nhận dạng chữ](#ocr) — 26 repo
+- [TTS — Chuyển chữ thành giọng nói](#tts) — 25 repo
+- [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 17 repo
+- [Kết hợp / đa năng](#ket-hop) — 35 repo
+- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 5 repo
 
 <a id="ocr"></a>
 
@@ -51,6 +51,7 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [devops-king-max/docflow](https://github.com/devops-king-max/docflow) — Kiểm tra hồ sơ tự động bằng OCR PaddleOCR + VietOCR kết hợp AI qua OpenCode Go. *(Ghi nhận 09/12/2026)*
 - [dopaminemeocam/FinSightAI](https://github.com/dopaminemeocam/FinSightAI) — Pipeline trích xuất báo cáo tài chính tiếng Việt bằng OCR, nhận dạng cấu trúc bảng và hậu xử lý bằng LLM thành dữ liệu có cấu trúc. *(Ghi nhận 10/12/2026)*
 - [NhanHuy07/ocr-hoa-don](https://github.com/NhanHuy07/ocr-hoa-don) — OCR hóa đơn bán lẻ tiếng Việt bằng Streamlit và Tesseract. *(Ghi nhận 10/12/2026)*
+- [nhoktinku4/vietocr-gpkd](https://github.com/nhoktinku4/vietocr-gpkd) — OCR Giấy phép kinh doanh (doanh nghiệp và hộ kinh doanh) bằng VietOCR kết hợp Docling Layout Heron và PP-OCRv4 chạy GPU CUDA. *(Ghi nhận 11/12/2026)*
 <a id="tts"></a>
 
 ## TTS — Chuyển chữ thành giọng nói
@@ -79,6 +80,8 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [DEHA-GLOBAL-PTE-LTD/sonasi-vietnamese-tts](https://github.com/DEHA-GLOBAL-PTE-LTD/sonasi-vietnamese-tts) — TTS tiếng Việt chạy trên thiết bị cho nền tảng Apple, viết bằng Swift. *(Ghi nhận 08/12/2026)*
 - [tuannhh/vieneu-studio](https://github.com/tuannhh/vieneu-studio) — MISA Voice Studio: ứng dụng đọc văn bản tiếng Việt và nhân bản giọng chạy trên Windows, phát triển trên nền VieNeu-TTS. *(Ghi nhận 09/12/2026)*
 - [totoro-light/tts-service](https://github.com/totoro-light/tts-service) — Dịch vụ TTS chạy local tương thích OpenAI, dùng Kokoro, Piper và VieNeu cho tiếng Anh, Nhật và Việt, có phát trực tuyến. *(Ghi nhận 10/12/2026)*
+- [Linhbhi/viet-tts-c99](https://github.com/Linhbhi/viet-tts-c99) — Động cơ TTS tiếng Việt 5 giọng viết bằng C99 thuần + WASM, không phụ thuộc ngoài, mô hình 1,1–1,7 MB, khoảng 9 lần thời gian thực trên ARM64 NEON. *(Ghi nhận 11/12/2026)*
+- [tvpsoft/VoiceOverStremio](https://github.com/tvpsoft/VoiceOverStremio) — Thuyết minh tiếng Việt cho phim Stremio trong IINA: đọc phụ đề tiếng Việt bằng VieNeu-TTS chạy local. *(Ghi nhận 11/12/2026)*
 <a id="stt-asr"></a>
 
 ## STT/ASR — Chuyển giọng nói thành chữ
@@ -99,6 +102,8 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [trinhhgiang/VieAccentASR-KD](https://github.com/trinhhgiang/VieAccentASR-KD) — Chưng cất tri thức bền vững theo nhóm cho ASR tiếng Việt đa phương ngữ, dùng wav2vec2 + CTC-DRO. *(Ghi nhận 08/12/2026)*
 - [webdev-toanpham/whisper-web](https://github.com/webdev-toanpham/whisper-web) — Nhận dạng giọng nói tiếng Việt ngay trong trình duyệt bằng PhoWhisper-small của VinAI, tinh chỉnh trên 844 giờ tiếng Việt. *(Ghi nhận 09/12/2026)*
 - [minhtilab/voicenote](https://github.com/minhtilab/voicenote) — Ghi chú dán và quản lý việc siêu nhẹ trên Windows (khoảng 26 MB RAM), có đọc chính tả tiếng Việt. *(Ghi nhận 09/12/2026)*
+- [xulytiengviet/BoxSpeech](https://github.com/xulytiengviet/BoxSpeech) — BoxSpeech-nano: mô hình ASR tiếng Việt chỉ 14M tham số, bản int8 nặng 20 MB, chạy offline trên điện thoại hoặc CPU yếu không cần gọi API. *(Ghi nhận 11/12/2026)*
+- [hoannh2004/qwen3-asr-vi](https://github.com/hoannh2004/qwen3-asr-vi) — Tinh chỉnh Qwen3-ASR-0.6B cho tiếng Việt chen tiếng Anh, đánh giá WER/CS-WER trên 6 tập công khai, demo Colab + Gradio, mô hình trên Hugging Face. *(Ghi nhận 11/12/2026)*
 <a id="ket-hop"></a>
 
 ## Kết hợp / đa năng
@@ -140,6 +145,7 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [nihs-labs/flash-trans-ai](https://github.com/nihs-labs/flash-trans-ai) — Dịch màn hình thời gian thực Việt/Anh/Nhật, OCR và dịch chạy hoàn toàn offline trên CPU. *(Ghi nhận 10/12/2026)*
 - [luongvancong/video-vietsub](https://github.com/luongvancong/video-vietsub) — Biến video thành bản thuyết minh tiếng Việt kèm phụ đề mềm, dùng whisper.cpp, DeepSeek và TTS. *(Ghi nhận 10/12/2026)*
 - [williamdomm/live-translator](https://github.com/williamdomm/live-translator) — Dịch phim trên thiết bị, ưu tiên riêng tư: nhận dạng giọng nói Whisper/Cohere, dịch bằng LLM local và TTS thần kinh thành phụ đề/lồng tiếng thời gian thực. *(Ghi nhận 10/12/2026)*
+- [AnhNgo18/TA-LiveSub](https://github.com/AnhNgo18/TA-LiveSub) — Dịch phụ đề game và video thời gian thực sang tiếng Việt, đọc bằng giọng AI. *(Ghi nhận 11/12/2026)*
 <a id="benchmark"></a>
 
 ## Benchmark, nghiên cứu và tài nguyên hỗ trợ
@@ -148,3 +154,4 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [reallyyy/ViRegional-ASR-Bench](https://github.com/reallyyy/ViRegional-ASR-Bench) — Benchmark ASR tiếng Việt theo vùng Bắc/Trung/Nam, đo tỷ lệ từ nhận sai trên bộ dữ liệu ViMD. *(Ghi nhận 02/12/2026)*
 - [nhathoang0110/vi-asr-bench](https://github.com/nhathoang0110/vi-asr-bench) — Bộ khung đánh giá tái lập được cho ASR tiếng Việt với 14 bộ kiểm thử và 28 hệ thống được chạy lại. *(Ghi nhận 04/12/2026)*
 - [ductruongvu23/ghi-giang-models](https://github.com/ductruongvu23/ghi-giang-models) — Mô hình PhoWhisper của VinAI chuyển sang định dạng ggml q5_1 cho whisper.cpp. *(Ghi nhận 06/12/2026)*
+- [PhanAnh1001/vietnamese-asr-noise-bench](https://github.com/PhanAnh1001/vietnamese-asr-noise-bench) — Đo ASR tiếng Việt trong nhiễu: WER của PhoWhisper trên VIVOS, độ chính xác VAD và ý định theo tỷ số tín hiệu trên nhiễu. *(Ghi nhận 11/12/2026)*
