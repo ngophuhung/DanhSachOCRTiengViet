@@ -2,8 +2,8 @@
 
 Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR, TTS và STT/ASR, được tổng hợp từ bản tin GitHub hằng ngày bắt đầu ngày 24/11/2026.
 
-- **Cập nhật lần cuối:** 11/12/2026
-- **Tổng số:** 108 repo
+- **Cập nhật lần cuối:** 12/12/2026
+- **Tổng số:** 115 repo
 
 ## Quy ước phân loại
 
@@ -16,9 +16,9 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 ## Mục lục
 
 - [OCR — Nhận dạng chữ](#ocr) — 26 repo
-- [TTS — Chuyển chữ thành giọng nói](#tts) — 25 repo
-- [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 17 repo
-- [Kết hợp / đa năng](#ket-hop) — 35 repo
+- [TTS — Chuyển chữ thành giọng nói](#tts) — 26 repo
+- [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 18 repo
+- [Kết hợp / đa năng](#ket-hop) — 40 repo
 - [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 5 repo
 
 <a id="ocr"></a>
@@ -82,6 +82,7 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [totoro-light/tts-service](https://github.com/totoro-light/tts-service) — Dịch vụ TTS chạy local tương thích OpenAI, dùng Kokoro, Piper và VieNeu cho tiếng Anh, Nhật và Việt, có phát trực tuyến. *(Ghi nhận 10/12/2026)*
 - [Linhbhi/viet-tts-c99](https://github.com/Linhbhi/viet-tts-c99) — Động cơ TTS tiếng Việt 5 giọng viết bằng C99 thuần + WASM, không phụ thuộc ngoài, mô hình 1,1–1,7 MB, khoảng 9 lần thời gian thực trên ARM64 NEON. *(Ghi nhận 11/12/2026)*
 - [tvpsoft/VoiceOverStremio](https://github.com/tvpsoft/VoiceOverStremio) — Thuyết minh tiếng Việt cho phim Stremio trong IINA: đọc phụ đề tiếng Việt bằng VieNeu-TTS chạy local. *(Ghi nhận 11/12/2026)*
+- [tuanpmt/vtts](https://github.com/tuanpmt/vtts) — TTS song ngữ siêu nhỏ chạy trọn trên vi điều khiển ESP32, có giọng Việt + Anh (nam-1, nu-10), mô hình 1,2–2,6 MB, không cần mạng hay đám mây. *(Ghi nhận 12/12/2026)*
 <a id="stt-asr"></a>
 
 ## STT/ASR — Chuyển giọng nói thành chữ
@@ -104,6 +105,7 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [minhtilab/voicenote](https://github.com/minhtilab/voicenote) — Ghi chú dán và quản lý việc siêu nhẹ trên Windows (khoảng 26 MB RAM), có đọc chính tả tiếng Việt. *(Ghi nhận 09/12/2026)*
 - [xulytiengviet/BoxSpeech](https://github.com/xulytiengviet/BoxSpeech) — BoxSpeech-nano: mô hình ASR tiếng Việt chỉ 14M tham số, bản int8 nặng 20 MB, chạy offline trên điện thoại hoặc CPU yếu không cần gọi API. *(Ghi nhận 11/12/2026)*
 - [hoannh2004/qwen3-asr-vi](https://github.com/hoannh2004/qwen3-asr-vi) — Tinh chỉnh Qwen3-ASR-0.6B cho tiếng Việt chen tiếng Anh, đánh giá WER/CS-WER trên 6 tập công khai, demo Colab + Gradio, mô hình trên Hugging Face. *(Ghi nhận 11/12/2026)*
+- [TuyenNguyenTran/meeting-transcripts-vi](https://github.com/TuyenNguyenTran/meeting-transcripts-vi) — Chuyển ghi âm họp tiếng Việt thành biên bản gắn tên người nói tự động bằng Soniox và dấu vân giọng pyannote chạy local. *(Ghi nhận 12/12/2026)*
 <a id="ket-hop"></a>
 
 ## Kết hợp / đa năng
@@ -146,6 +148,11 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [luongvancong/video-vietsub](https://github.com/luongvancong/video-vietsub) — Biến video thành bản thuyết minh tiếng Việt kèm phụ đề mềm, dùng whisper.cpp, DeepSeek và TTS. *(Ghi nhận 10/12/2026)*
 - [williamdomm/live-translator](https://github.com/williamdomm/live-translator) — Dịch phim trên thiết bị, ưu tiên riêng tư: nhận dạng giọng nói Whisper/Cohere, dịch bằng LLM local và TTS thần kinh thành phụ đề/lồng tiếng thời gian thực. *(Ghi nhận 10/12/2026)*
 - [AnhNgo18/TA-LiveSub](https://github.com/AnhNgo18/TA-LiveSub) — Dịch phụ đề game và video thời gian thực sang tiếng Việt, đọc bằng giọng AI. *(Ghi nhận 11/12/2026)*
+- [TakiAcademy-AI/taki-converter](https://github.com/TakiAcademy-AI/taki-converter) — Chuyển tài liệu hàng loạt ngay trên máy (Word, Excel, PowerPoint, PDF, ảnh) kèm OCR tiếng Việt, mã nguồn AGPL-3.0. *(Ghi nhận 12/12/2026)*
+- [navihat/video-studio](https://github.com/navihat/video-studio) — Website tạo video chạy hoàn toàn local với giọng đọc tiếng Việt VieNeu-TTS và nhân bản giọng, dùng được cho mục đích thương mại. *(Ghi nhận 12/12/2026)*
+- [nngocnd/receptionist-robot](https://github.com/nngocnd/receptionist-robot) — Robot lễ tân hội thoại giọng nói Việt/Anh bằng LiveKit Agents, có từ đánh thức, nhận dạng giọng và bộ nhớ dài hạn trên Postgres. *(Ghi nhận 12/12/2026)*
+- [ekt0810/so-cong-no-ai](https://github.com/ekt0810/so-cong-no-ai) — Ứng dụng Android Sổ Công Nợ AI: OCR ảnh thật, quản lý công nợ, VietQR và ESP32. *(Ghi nhận 12/12/2026)*
+- [MachHongHai/HaizFlow](https://github.com/MachHongHai/HaizFlow) — Ứng dụng Windows miễn phí tải, dịch, tạo phụ đề và lồng tiếng video bằng mô hình local, nhân bản giọng, xử lý hàng loạt và che phụ đề gốc bằng OCR. *(Ghi nhận 12/12/2026)*
 <a id="benchmark"></a>
 
 ## Benchmark, nghiên cứu và tài nguyên hỗ trợ
