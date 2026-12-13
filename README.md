@@ -2,8 +2,8 @@
 
 Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR, TTS và STT/ASR, được tổng hợp từ bản tin GitHub hằng ngày bắt đầu ngày 24/11/2026.
 
-- **Cập nhật lần cuối:** 12/12/2026
-- **Tổng số:** 115 repo
+- **Cập nhật lần cuối:** 13/12/2026
+- **Tổng số:** 118 repo
 
 ## Quy ước phân loại
 
@@ -15,10 +15,10 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 ## Mục lục
 
-- [OCR — Nhận dạng chữ](#ocr) — 26 repo
+- [OCR — Nhận dạng chữ](#ocr) — 27 repo
 - [TTS — Chuyển chữ thành giọng nói](#tts) — 26 repo
 - [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 18 repo
-- [Kết hợp / đa năng](#ket-hop) — 40 repo
+- [Kết hợp / đa năng](#ket-hop) — 42 repo
 - [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 5 repo
 
 <a id="ocr"></a>
@@ -52,6 +52,7 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [dopaminemeocam/FinSightAI](https://github.com/dopaminemeocam/FinSightAI) — Pipeline trích xuất báo cáo tài chính tiếng Việt bằng OCR, nhận dạng cấu trúc bảng và hậu xử lý bằng LLM thành dữ liệu có cấu trúc. *(Ghi nhận 10/12/2026)*
 - [NhanHuy07/ocr-hoa-don](https://github.com/NhanHuy07/ocr-hoa-don) — OCR hóa đơn bán lẻ tiếng Việt bằng Streamlit và Tesseract. *(Ghi nhận 10/12/2026)*
 - [nhoktinku4/vietocr-gpkd](https://github.com/nhoktinku4/vietocr-gpkd) — OCR Giấy phép kinh doanh (doanh nghiệp và hộ kinh doanh) bằng VietOCR kết hợp Docling Layout Heron và PP-OCRv4 chạy GPU CUDA. *(Ghi nhận 11/12/2026)*
+- [mythn2001-maker/scan_app](https://github.com/mythn2001-maker/scan_app) — Quét giấy tờ tự tìm viền, nắn phẳng, thẻ ID/CCCD lên A4, ký tên, OCR tiếng Việt offline, xuất PDF nhẹ hoặc PDF tìm kiếm được. *(Ghi nhận 13/12/2026)*
 <a id="tts"></a>
 
 ## TTS — Chuyển chữ thành giọng nói
@@ -153,6 +154,8 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [nngocnd/receptionist-robot](https://github.com/nngocnd/receptionist-robot) — Robot lễ tân hội thoại giọng nói Việt/Anh bằng LiveKit Agents, có từ đánh thức, nhận dạng giọng và bộ nhớ dài hạn trên Postgres. *(Ghi nhận 12/12/2026)*
 - [ekt0810/so-cong-no-ai](https://github.com/ekt0810/so-cong-no-ai) — Ứng dụng Android Sổ Công Nợ AI: OCR ảnh thật, quản lý công nợ, VietQR và ESP32. *(Ghi nhận 12/12/2026)*
 - [MachHongHai/HaizFlow](https://github.com/MachHongHai/HaizFlow) — Ứng dụng Windows miễn phí tải, dịch, tạo phụ đề và lồng tiếng video bằng mô hình local, nhân bản giọng, xử lý hàng loạt và che phụ đề gốc bằng OCR. *(Ghi nhận 12/12/2026)*
+- [htcuong27/subtitle-translator](https://github.com/htcuong27/subtitle-translator) — Ứng dụng web chạy trên máy và CLI tạo phụ đề tiếng Việt/Anh bằng Whisper, OCR và AI; chọn vùng OCR, chỉnh SRT, xử lý hàng loạt, xuất MP4. *(Ghi nhận 13/12/2026)*
+- [ThienTan142/DOANTN](https://github.com/ThienTan142/DOANTN) — Nhận dạng ngôn ngữ ký hiệu tiếng Việt liên tục bằng CTC, tra gloss thành chữ và phát giọng tiếng Việt cục bộ. *(Ghi nhận 13/12/2026)*
 <a id="benchmark"></a>
 
 ## Benchmark, nghiên cứu và tài nguyên hỗ trợ
