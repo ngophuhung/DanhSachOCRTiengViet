@@ -2,8 +2,8 @@
 
 Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR, TTS và STT/ASR, được tổng hợp từ bản tin GitHub hằng ngày bắt đầu ngày 24/11/2026.
 
-- **Cập nhật lần cuối:** 13/12/2026
-- **Tổng số:** 118 repo
+- **Cập nhật lần cuối:** 14/12/2026
+- **Tổng số:** 124 repo
 
 ## Quy ước phân loại
 
@@ -15,10 +15,10 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 ## Mục lục
 
-- [OCR — Nhận dạng chữ](#ocr) — 27 repo
-- [TTS — Chuyển chữ thành giọng nói](#tts) — 26 repo
-- [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 18 repo
-- [Kết hợp / đa năng](#ket-hop) — 42 repo
+- [OCR — Nhận dạng chữ](#ocr) — 28 repo
+- [TTS — Chuyển chữ thành giọng nói](#tts) — 27 repo
+- [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 19 repo
+- [Kết hợp / đa năng](#ket-hop) — 45 repo
 - [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 5 repo
 
 <a id="ocr"></a>
@@ -53,6 +53,7 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [NhanHuy07/ocr-hoa-don](https://github.com/NhanHuy07/ocr-hoa-don) — OCR hóa đơn bán lẻ tiếng Việt bằng Streamlit và Tesseract. *(Ghi nhận 10/12/2026)*
 - [nhoktinku4/vietocr-gpkd](https://github.com/nhoktinku4/vietocr-gpkd) — OCR Giấy phép kinh doanh (doanh nghiệp và hộ kinh doanh) bằng VietOCR kết hợp Docling Layout Heron và PP-OCRv4 chạy GPU CUDA. *(Ghi nhận 11/12/2026)*
 - [mythn2001-maker/scan_app](https://github.com/mythn2001-maker/scan_app) — Quét giấy tờ tự tìm viền, nắn phẳng, thẻ ID/CCCD lên A4, ký tên, OCR tiếng Việt offline, xuất PDF nhẹ hoặc PDF tìm kiếm được. *(Ghi nhận 13/12/2026)*
+- [phuocnguyen90/paraOCR](https://github.com/phuocnguyen90/paraOCR) — Pipeline OCR song song thật cho xử lý tài liệu quy mô lớn, hỗ trợ EasyOCR, PaddleOCR và Tesseract, tối ưu cho tiếng Việt, có giao diện web, chạy local hoặc Google Colab. *(Ghi nhận 14/12/2026)*
 <a id="tts"></a>
 
 ## TTS — Chuyển chữ thành giọng nói
@@ -84,6 +85,7 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [Linhbhi/viet-tts-c99](https://github.com/Linhbhi/viet-tts-c99) — Động cơ TTS tiếng Việt 5 giọng viết bằng C99 thuần + WASM, không phụ thuộc ngoài, mô hình 1,1–1,7 MB, khoảng 9 lần thời gian thực trên ARM64 NEON. *(Ghi nhận 11/12/2026)*
 - [tvpsoft/VoiceOverStremio](https://github.com/tvpsoft/VoiceOverStremio) — Thuyết minh tiếng Việt cho phim Stremio trong IINA: đọc phụ đề tiếng Việt bằng VieNeu-TTS chạy local. *(Ghi nhận 11/12/2026)*
 - [tuanpmt/vtts](https://github.com/tuanpmt/vtts) — TTS song ngữ siêu nhỏ chạy trọn trên vi điều khiển ESP32, có giọng Việt + Anh (nam-1, nu-10), mô hình 1,2–2,6 MB, không cần mạng hay đám mây. *(Ghi nhận 12/12/2026)*
+- [Cuongyd196/cit-voice-studio](https://github.com/Cuongyd196/cit-voice-studio) — Studio TTS miễn phí chạy offline trên máy cá nhân, giọng tự nhiên tiếng Việt và hơn 30 ngôn ngữ khác. *(Ghi nhận 14/12/2026)*
 <a id="stt-asr"></a>
 
 ## STT/ASR — Chuyển giọng nói thành chữ
@@ -107,6 +109,7 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [xulytiengviet/BoxSpeech](https://github.com/xulytiengviet/BoxSpeech) — BoxSpeech-nano: mô hình ASR tiếng Việt chỉ 14M tham số, bản int8 nặng 20 MB, chạy offline trên điện thoại hoặc CPU yếu không cần gọi API. *(Ghi nhận 11/12/2026)*
 - [hoannh2004/qwen3-asr-vi](https://github.com/hoannh2004/qwen3-asr-vi) — Tinh chỉnh Qwen3-ASR-0.6B cho tiếng Việt chen tiếng Anh, đánh giá WER/CS-WER trên 6 tập công khai, demo Colab + Gradio, mô hình trên Hugging Face. *(Ghi nhận 11/12/2026)*
 - [TuyenNguyenTran/meeting-transcripts-vi](https://github.com/TuyenNguyenTran/meeting-transcripts-vi) — Chuyển ghi âm họp tiếng Việt thành biên bản gắn tên người nói tự động bằng Soniox và dấu vân giọng pyannote chạy local. *(Ghi nhận 12/12/2026)*
+- [AdeliaHoang/Vi-Asian-Streaming-ASR-NeMo](https://github.com/AdeliaHoang/Vi-Asian-Streaming-ASR-NeMo) — Nhận dạng giọng nói thời gian thực tiếng Việt và đa ngôn ngữ châu Á, tinh chỉnh NVIDIA NeMo FastConformer, tối ưu bằng TensorRT. *(Ghi nhận 14/12/2026)*
 <a id="ket-hop"></a>
 
 ## Kết hợp / đa năng
@@ -156,6 +159,9 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [MachHongHai/HaizFlow](https://github.com/MachHongHai/HaizFlow) — Ứng dụng Windows miễn phí tải, dịch, tạo phụ đề và lồng tiếng video bằng mô hình local, nhân bản giọng, xử lý hàng loạt và che phụ đề gốc bằng OCR. *(Ghi nhận 12/12/2026)*
 - [htcuong27/subtitle-translator](https://github.com/htcuong27/subtitle-translator) — Ứng dụng web chạy trên máy và CLI tạo phụ đề tiếng Việt/Anh bằng Whisper, OCR và AI; chọn vùng OCR, chỉnh SRT, xử lý hàng loạt, xuất MP4. *(Ghi nhận 13/12/2026)*
 - [ThienTan142/DOANTN](https://github.com/ThienTan142/DOANTN) — Nhận dạng ngôn ngữ ký hiệu tiếng Việt liên tục bằng CTC, tra gloss thành chữ và phát giọng tiếng Việt cục bộ. *(Ghi nhận 13/12/2026)*
+- [qvinh8726/VietSub-Studio](https://github.com/qvinh8726/VietSub-Studio) — Quy trình Windows mã nguồn mở: OCR phụ đề video Douyin/MP4, xem trước vùng cắt chỉnh được, hàng đợi tuần tự, dịch bằng Gemini Notebook thành phụ đề SRT tiếng Việt đã kiểm chứng. *(Ghi nhận 14/12/2026)*
+- [thanhpham1108/viet-story-video](https://github.com/thanhpham1108/viet-story-video) — Kỹ năng cho Codex dựng phim kể chuyện tiếng Việt với VieNeu, hoạt họa, bản đồ và phụ đề đồng bộ; năm mẫu cho sách, Qur’an, Kinh Thánh, lịch sử và xã hội. *(Ghi nhận 14/12/2026)*
+- [bao1scada/tiktok-video-automation](https://github.com/bao1scada/tiktok-video-automation) — Tạo video dọc TikTok/Shorts tự động quanh MoneyPrinterTurbo, kịch bản tiếng Việt UTF-8, thuyết minh TTS và dựng bằng FFmpeg. *(Ghi nhận 14/12/2026)*
 <a id="benchmark"></a>
 
 ## Benchmark, nghiên cứu và tài nguyên hỗ trợ
