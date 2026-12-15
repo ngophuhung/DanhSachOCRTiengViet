@@ -2,8 +2,8 @@
 
 Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR, TTS và STT/ASR, được tổng hợp từ bản tin GitHub hằng ngày bắt đầu ngày 24/11/2026.
 
-- **Cập nhật lần cuối:** 14/12/2026
-- **Tổng số:** 124 repo
+- **Cập nhật lần cuối:** 15/12/2026
+- **Tổng số:** 130 repo
 
 ## Quy ước phân loại
 
@@ -15,11 +15,11 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 ## Mục lục
 
-- [OCR — Nhận dạng chữ](#ocr) — 28 repo
+- [OCR — Nhận dạng chữ](#ocr) — 30 repo
 - [TTS — Chuyển chữ thành giọng nói](#tts) — 27 repo
-- [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 19 repo
-- [Kết hợp / đa năng](#ket-hop) — 45 repo
-- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 5 repo
+- [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 21 repo
+- [Kết hợp / đa năng](#ket-hop) — 46 repo
+- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 6 repo
 
 <a id="ocr"></a>
 
@@ -54,6 +54,9 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [nhoktinku4/vietocr-gpkd](https://github.com/nhoktinku4/vietocr-gpkd) — OCR Giấy phép kinh doanh (doanh nghiệp và hộ kinh doanh) bằng VietOCR kết hợp Docling Layout Heron và PP-OCRv4 chạy GPU CUDA. *(Ghi nhận 11/12/2026)*
 - [mythn2001-maker/scan_app](https://github.com/mythn2001-maker/scan_app) — Quét giấy tờ tự tìm viền, nắn phẳng, thẻ ID/CCCD lên A4, ký tên, OCR tiếng Việt offline, xuất PDF nhẹ hoặc PDF tìm kiếm được. *(Ghi nhận 13/12/2026)*
 - [phuocnguyen90/paraOCR](https://github.com/phuocnguyen90/paraOCR) — Pipeline OCR song song thật cho xử lý tài liệu quy mô lớn, hỗ trợ EasyOCR, PaddleOCR và Tesseract, tối ưu cho tiếng Việt, có giao diện web, chạy local hoặc Google Colab. *(Ghi nhận 14/12/2026)*
+- [NgocMinh000/ocr-rag-2-chat](https://github.com/NgocMinh000/ocr-rag-2-chat) — Động cơ OCR tài liệu tiếng Việt offline: pipeline MinerU kết hợp bộ nhận dạng VietOCR (mã nguồn công khai, mô hình/bánh xe phân phối riêng). *(Ghi nhận 15/12/2026)*
+- [ng-dung12055/hoc-may-nang-cao-ocr-cong-van](https://github.com/ng-dung12055/hoc-may-nang-cao-ocr-cong-van) — Tinh chỉnh VietOCR và soát chính tả sau OCR cho công văn tiếng Việt. *(Ghi nhận 15/12/2026)*
+
 <a id="tts"></a>
 
 ## TTS — Chuyển chữ thành giọng nói
@@ -110,6 +113,9 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [hoannh2004/qwen3-asr-vi](https://github.com/hoannh2004/qwen3-asr-vi) — Tinh chỉnh Qwen3-ASR-0.6B cho tiếng Việt chen tiếng Anh, đánh giá WER/CS-WER trên 6 tập công khai, demo Colab + Gradio, mô hình trên Hugging Face. *(Ghi nhận 11/12/2026)*
 - [TuyenNguyenTran/meeting-transcripts-vi](https://github.com/TuyenNguyenTran/meeting-transcripts-vi) — Chuyển ghi âm họp tiếng Việt thành biên bản gắn tên người nói tự động bằng Soniox và dấu vân giọng pyannote chạy local. *(Ghi nhận 12/12/2026)*
 - [AdeliaHoang/Vi-Asian-Streaming-ASR-NeMo](https://github.com/AdeliaHoang/Vi-Asian-Streaming-ASR-NeMo) — Nhận dạng giọng nói thời gian thực tiếng Việt và đa ngôn ngữ châu Á, tinh chỉnh NVIDIA NeMo FastConformer, tối ưu bằng TensorRT. *(Ghi nhận 14/12/2026)*
+- [Violetta147/PBL6](https://github.com/Violetta147/PBL6) — Nguyên mẫu nghiên cứu phụ đề chuyển giọng nói tiếng Việt thành chữ trên kính thông minh. *(Ghi nhận 15/12/2026)*
+- [wblekhoa/speakease](https://github.com/wblekhoa/speakease) — Đọc chính tả trên macOS ưu tiên tiếng Việt: giữ phím, nói, chữ được dán ở bất cứ đâu; nhận dạng trên thiết bị và làm sạch bằng Apple Intelligence. *(Ghi nhận 15/12/2026)*
+
 <a id="ket-hop"></a>
 
 ## Kết hợp / đa năng
@@ -162,6 +168,8 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [qvinh8726/VietSub-Studio](https://github.com/qvinh8726/VietSub-Studio) — Quy trình Windows mã nguồn mở: OCR phụ đề video Douyin/MP4, xem trước vùng cắt chỉnh được, hàng đợi tuần tự, dịch bằng Gemini Notebook thành phụ đề SRT tiếng Việt đã kiểm chứng. *(Ghi nhận 14/12/2026)*
 - [thanhpham1108/viet-story-video](https://github.com/thanhpham1108/viet-story-video) — Kỹ năng cho Codex dựng phim kể chuyện tiếng Việt với VieNeu, hoạt họa, bản đồ và phụ đề đồng bộ; năm mẫu cho sách, Qur’an, Kinh Thánh, lịch sử và xã hội. *(Ghi nhận 14/12/2026)*
 - [bao1scada/tiktok-video-automation](https://github.com/bao1scada/tiktok-video-automation) — Tạo video dọc TikTok/Shorts tự động quanh MoneyPrinterTurbo, kịch bản tiếng Việt UTF-8, thuyết minh TTS và dựng bằng FFmpeg. *(Ghi nhận 14/12/2026)*
+- [vietcodexcom/vietcodex-api-mcp](https://github.com/vietcodexcom/vietcodex-api-mcp) — Máy chủ MCP (chuẩn kết nối cho AI agent) từ xa cho VietCodex Unified API: OCR phụ đề cứng video, ASR âm thanh, OCR bảng PDF tiếng Việt. *(Ghi nhận 15/12/2026)*
+
 <a id="benchmark"></a>
 
 ## Benchmark, nghiên cứu và tài nguyên hỗ trợ
@@ -171,3 +179,4 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [nhathoang0110/vi-asr-bench](https://github.com/nhathoang0110/vi-asr-bench) — Bộ khung đánh giá tái lập được cho ASR tiếng Việt với 14 bộ kiểm thử và 28 hệ thống được chạy lại. *(Ghi nhận 04/12/2026)*
 - [ductruongvu23/ghi-giang-models](https://github.com/ductruongvu23/ghi-giang-models) — Mô hình PhoWhisper của VinAI chuyển sang định dạng ggml q5_1 cho whisper.cpp. *(Ghi nhận 06/12/2026)*
 - [PhanAnh1001/vietnamese-asr-noise-bench](https://github.com/PhanAnh1001/vietnamese-asr-noise-bench) — Đo ASR tiếng Việt trong nhiễu: WER của PhoWhisper trên VIVOS, độ chính xác VAD và ý định theo tỷ số tín hiệu trên nhiễu. *(Ghi nhận 11/12/2026)*
+- [quangpnhe17/speech-ai-lab-v3](https://github.com/quangpnhe17/speech-ai-lab-v3) — Phòng thí nghiệm nghiên cứu và benchmark chuyển giọng nói tiếng Việt thành chữ. *(Ghi nhận 15/12/2026)*
