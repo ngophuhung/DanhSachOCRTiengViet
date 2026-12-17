@@ -2,8 +2,8 @@
 
 Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR, TTS và STT/ASR, được tổng hợp từ bản tin GitHub hằng ngày bắt đầu ngày 24/11/2026.
 
-- **Cập nhật lần cuối:** 16/12/2026
-- **Tổng số:** 136 repo
+- **Cập nhật lần cuối:** 17/12/2026
+- **Tổng số:** 143 repo
 
 ## Quy ước phân loại
 
@@ -15,11 +15,11 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 ## Mục lục
 
-- [OCR — Nhận dạng chữ](#ocr) — 31 repo
-- [TTS — Chuyển chữ thành giọng nói](#tts) — 30 repo
-- [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 21 repo
-- [Kết hợp / đa năng](#ket-hop) — 47 repo
-- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 7 repo
+- [OCR — Nhận dạng chữ](#ocr) — 33 repo
+- [TTS — Chuyển chữ thành giọng nói](#tts) — 31 repo
+- [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 22 repo
+- [Kết hợp / đa năng](#ket-hop) — 49 repo
+- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 8 repo
 
 <a id="ocr"></a>
 
@@ -58,6 +58,9 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [ng-dung12055/hoc-may-nang-cao-ocr-cong-van](https://github.com/ng-dung12055/hoc-may-nang-cao-ocr-cong-van) — Tinh chỉnh VietOCR và soát chính tả sau OCR cho công văn tiếng Việt. *(Ghi nhận 15/12/2026)*
 - [PhucDong2006/DACN_Nhan_Dien_Bien_So_Xe](https://github.com/PhucDong2006/DACN_Nhan_Dien_Bien_So_Xe) — Nhận dạng biển số xe Việt Nam bằng YOLOv11n kết hợp VietOCR, đối chứng EasyOCR/OpenCV và lưu lịch sử vào cơ sở dữ liệu. *(Ghi nhận 16/12/2026)*
 
+- [thang1834/ocr-land-forms](https://github.com/thang1834/ocr-land-forms) — Mẫu pipeline OCR biểu mẫu thửa đất tiếng Việt bằng RapidOCR, trích trường thông tin và kiểm tra tính hợp lệ. *(Ghi nhận 17/12/2026)*
+- [TuanMinh21/AddressOCR](https://github.com/TuanMinh21/AddressOCR) — Phát hiện và nhận dạng địa chỉ tiếng Việt trên biển hiệu. *(Ghi nhận 17/12/2026)*
+
 <a id="tts"></a>
 
 ## TTS — Chuyển chữ thành giọng nói
@@ -90,9 +93,11 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [tvpsoft/VoiceOverStremio](https://github.com/tvpsoft/VoiceOverStremio) — Thuyết minh tiếng Việt cho phim Stremio trong IINA: đọc phụ đề tiếng Việt bằng VieNeu-TTS chạy local. *(Ghi nhận 11/12/2026)*
 - [tuanpmt/vtts](https://github.com/tuanpmt/vtts) — TTS song ngữ siêu nhỏ chạy trọn trên vi điều khiển ESP32, có giọng Việt + Anh (nam-1, nu-10), mô hình 1,2–2,6 MB, không cần mạng hay đám mây. *(Ghi nhận 12/12/2026)*
 - [Cuongyd196/cit-voice-studio](https://github.com/Cuongyd196/cit-voice-studio) — Studio TTS miễn phí chạy offline trên máy cá nhân, giọng tự nhiên tiếng Việt và hơn 30 ngôn ngữ khác. *(Ghi nhận 14/12/2026)*
-- [Biubiu82/bambu](https://github.com/Biubiu82/bambu) — Mô hình TTS tiếng Việt trọng số mở 82 triệu tham số, tinh chỉnh từ Kokoro-82M, đọc đủ thanh điệu, số/ngày/đơn vị/công thức và chạy nhanh hơn thời gian thực trên CPU. *(Ghi nhận 16/12/2026)*
+- [Biubiu82/bambu-breeze](https://github.com/Biubiu82/bambu-breeze) — Mô hình TTS tiếng Việt trọng số mở 82 triệu tham số, tinh chỉnh từ Kokoro-82M, đọc đủ thanh điệu, số/ngày/đơn vị/công thức và chạy nhanh hơn thời gian thực trên CPU. *(Ghi nhận 16/12/2026)*
 - [zeroweight-ai/ZeroTTS](https://github.com/zeroweight-ai/ZeroTTS) — TTS tiếng Việt zero-shot nhân bản giọng từ 3 giây âm thanh mẫu, phát trực tuyến thời gian thực trên CPU, không cần GPU. *(Ghi nhận 16/12/2026)*
 - [letrungdung224/doc-van-ban](https://github.com/letrungdung224/doc-van-ban) — Đọc văn bản tiếng Việt/Anh bằng giọng sẵn có của trình duyệt trong một file HTML duy nhất, xử lý hoàn toàn trên máy. *(Ghi nhận 16/12/2026)*
+- [adamwang99/adam-tts](https://github.com/adamwang99/adam-tts) — TTS tiếng Việt và nhân bản giọng chạy trên máy Windows cá nhân, miễn phí cho mục đích phi thương mại. *(Ghi nhận 17/12/2026)*
+
 <a id="stt-asr"></a>
 
 ## STT/ASR — Chuyển giọng nói thành chữ
@@ -119,6 +124,8 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [AdeliaHoang/Vi-Asian-Streaming-ASR-NeMo](https://github.com/AdeliaHoang/Vi-Asian-Streaming-ASR-NeMo) — Nhận dạng giọng nói thời gian thực tiếng Việt và đa ngôn ngữ châu Á, tinh chỉnh NVIDIA NeMo FastConformer, tối ưu bằng TensorRT. *(Ghi nhận 14/12/2026)*
 - [Violetta147/PBL6](https://github.com/Violetta147/PBL6) — Nguyên mẫu nghiên cứu phụ đề chuyển giọng nói tiếng Việt thành chữ trên kính thông minh. *(Ghi nhận 15/12/2026)*
 - [wblekhoa/speakease](https://github.com/wblekhoa/speakease) — Đọc chính tả trên macOS ưu tiên tiếng Việt: giữ phím, nói, chữ được dán ở bất cứ đâu; nhận dạng trên thiết bị và làm sạch bằng Apple Intelligence. *(Ghi nhận 15/12/2026)*
+
+- [drquochoai/Flowtype-by-bsquochoainew](https://github.com/drquochoai/Flowtype-by-bsquochoainew) — Đọc chính tả trên Windows: giữ phím tắt rồi nói, Gemini Live chuyển giọng thành chữ, AI biên tập/dịch rồi tự dán vào ô đang gõ; Tauri 2 + Rust, một file exe khoảng 4 MB. *(Ghi nhận 17/12/2026)*
 
 <a id="ket-hop"></a>
 
@@ -175,6 +182,9 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [vietcodexcom/vietcodex-api-mcp](https://github.com/vietcodexcom/vietcodex-api-mcp) — Máy chủ MCP (chuẩn kết nối cho AI agent) từ xa cho VietCodex Unified API: OCR phụ đề cứng video, ASR âm thanh, OCR bảng PDF tiếng Việt. *(Ghi nhận 15/12/2026)*
 - [congtam88/Tamkun](https://github.com/congtam88/Tamkun) — Dịch truyện tranh Nhật/Trung sang tiếng Việt trực tiếp trên màn hình Windows, dò vùng chữ bằng OpenCV và dịch qua Gemini/Groq/OpenRouter, không cần GPU rời. *(Ghi nhận 16/12/2026)*
 
+- [dearboy9x9/Kiendle-ereader-Android](https://github.com/dearboy9x9/Kiendle-ereader-Android) — Ứng dụng Android đọc sách và nghe truyện AI tiếng Việt (EPUB, PDF, PRC, MOBI, DOCX, CBZ), lật trang 2D, tua ±10 giây ở màn hình khóa, miễn phí, không quảng cáo. *(Ghi nhận 17/12/2026)*
+- [minhhoang2007/offline-vietnamese-voice-assistant](https://github.com/minhhoang2007/offline-vietnamese-voice-assistant) — Trợ lý giọng nói tiếng Việt hoàn toàn offline trên Samsung Galaxy A15: Qwen3.5-0.8B, Zipformer-vi tinh chỉnh và VieNeu-TTS INT8, lớp phủ Android. *(Ghi nhận 17/12/2026)*
+
 <a id="benchmark"></a>
 
 ## Benchmark, nghiên cứu và tài nguyên hỗ trợ
@@ -186,3 +196,4 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [PhanAnh1001/vietnamese-asr-noise-bench](https://github.com/PhanAnh1001/vietnamese-asr-noise-bench) — Đo ASR tiếng Việt trong nhiễu: WER của PhoWhisper trên VIVOS, độ chính xác VAD và ý định theo tỷ số tín hiệu trên nhiễu. *(Ghi nhận 11/12/2026)*
 - [quangpnhe17/speech-ai-lab-v3](https://github.com/quangpnhe17/speech-ai-lab-v3) — Phòng thí nghiệm nghiên cứu và benchmark chuyển giọng nói tiếng Việt thành chữ. *(Ghi nhận 15/12/2026)*
 - [TanKhoiTV/kavi-benchmark](https://github.com/TanKhoiTV/kavi-benchmark) — Bộ khung benchmark và kết quả công bố cho dịch giọng nói Việt–Anh hoàn toàn offline trên thiết bị Snapdragon 8 Gen 2 (VAD → ASR → dịch máy → TTS). *(Ghi nhận 16/12/2026)*
+- [BigBearUH/phowhisper-models](https://github.com/BigBearUH/phowhisper-models) — Mô hình PhoWhisper của VinAI chuyển sang định dạng ggml cho whisper.cpp, giấy phép BSD-3-Clause. *(Ghi nhận 17/12/2026)*
