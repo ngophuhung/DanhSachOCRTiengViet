@@ -2,8 +2,8 @@
 
 Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR, TTS và STT/ASR, được tổng hợp từ bản tin GitHub hằng ngày bắt đầu ngày 24/11/2026.
 
-- **Cập nhật lần cuối:** 17/12/2026
-- **Tổng số:** 143 repo
+- **Cập nhật lần cuối:** 18/12/2026
+- **Tổng số:** 151 repo
 
 ## Quy ước phân loại
 
@@ -15,11 +15,11 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 ## Mục lục
 
-- [OCR — Nhận dạng chữ](#ocr) — 33 repo
+- [OCR — Nhận dạng chữ](#ocr) — 36 repo
 - [TTS — Chuyển chữ thành giọng nói](#tts) — 31 repo
-- [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 22 repo
-- [Kết hợp / đa năng](#ket-hop) — 49 repo
-- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 8 repo
+- [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 23 repo
+- [Kết hợp / đa năng](#ket-hop) — 52 repo
+- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 9 repo
 
 <a id="ocr"></a>
 
@@ -60,6 +60,10 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 - [thang1834/ocr-land-forms](https://github.com/thang1834/ocr-land-forms) — Mẫu pipeline OCR biểu mẫu thửa đất tiếng Việt bằng RapidOCR, trích trường thông tin và kiểm tra tính hợp lệ. *(Ghi nhận 17/12/2026)*
 - [TuanMinh21/AddressOCR](https://github.com/TuanMinh21/AddressOCR) — Phát hiện và nhận dạng địa chỉ tiếng Việt trên biển hiệu. *(Ghi nhận 17/12/2026)*
+
+- [huynhtoanthang304/vietnamese-receipt-kie](https://github.com/huynhtoanthang304/vietnamese-receipt-kie) — Tinh chỉnh mô hình Qwen-VL bằng QLoRA để trích xuất thông tin hóa đơn tiếng Việt trên bộ MC-OCR 2021. *(Ghi nhận 18/12/2026)*
+- [Gnoltd/quet-tai-lieu](https://github.com/Gnoltd/quet-tai-lieu) — Quét tài liệu ngay trong trình duyệt: nắn phẳng, OCR tiếng Việt, xuất PDF. *(Ghi nhận 18/12/2026)*
+- [thachtanapsi/read_report](https://github.com/thachtanapsi/read_report) — Thu thập, đọc và đối chiếu báo cáo tài chính Việt Nam, OCR và xuất dữ liệu panel ra Excel. *(Ghi nhận 18/12/2026)*
 
 <a id="tts"></a>
 
@@ -127,6 +131,8 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 - [drquochoai/Flowtype-by-bsquochoainew](https://github.com/drquochoai/Flowtype-by-bsquochoainew) — Đọc chính tả trên Windows: giữ phím tắt rồi nói, Gemini Live chuyển giọng thành chữ, AI biên tập/dịch rồi tự dán vào ô đang gõ; Tauri 2 + Rust, một file exe khoảng 4 MB. *(Ghi nhận 17/12/2026)*
 
+- [nguyenthanhnam14112-wq/ViSlim](https://github.com/nguyenthanhnam14112-wq/ViSlim) — ASR tiếng Việt đa phương ngữ chạy offline, ưu tiên riêng tư: nén mô hình 967 MB xuống 137,6 MB ONNX 4-bit, WER 9,89%, kèm ứng dụng Flutter. *(Ghi nhận 18/12/2026)*
+
 <a id="ket-hop"></a>
 
 ## Kết hợp / đa năng
@@ -185,6 +191,10 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [dearboy9x9/Kiendle-ereader-Android](https://github.com/dearboy9x9/Kiendle-ereader-Android) — Ứng dụng Android đọc sách và nghe truyện AI tiếng Việt (EPUB, PDF, PRC, MOBI, DOCX, CBZ), lật trang 2D, tua ±10 giây ở màn hình khóa, miễn phí, không quảng cáo. *(Ghi nhận 17/12/2026)*
 - [minhhoang2007/offline-vietnamese-voice-assistant](https://github.com/minhhoang2007/offline-vietnamese-voice-assistant) — Trợ lý giọng nói tiếng Việt hoàn toàn offline trên Samsung Galaxy A15: Qwen3.5-0.8B, Zipformer-vi tinh chỉnh và VieNeu-TTS INT8, lớp phủ Android. *(Ghi nhận 17/12/2026)*
 
+- [ttamZ1/SnapTranslate](https://github.com/ttamZ1/SnapTranslate) — Dịch vùng màn hình Windows và Android không cần API key, chỉ giữ dữ liệu trong RAM: OCR offline RapidOCR/WinRT/ML Kit, lớp phủ dịch tại chỗ và TTS. *(Ghi nhận 18/12/2026)*
+- [nguyentatkiem/voxreader](https://github.com/nguyentatkiem/voxreader) — VoxReader: ứng dụng Flutter đọc sách và web bằng giọng AI offline (VieNeu v3 Turbo, Piper, Kokoro-82M), kèm OCR, ghi chú và dịch. *(Ghi nhận 18/12/2026)*
+- [subelips/avdub-pipeline](https://github.com/subelips/avdub-pipeline) — Quy trình 3 giai đoạn tự động bản địa hóa và lồng tiếng video bằng Whisper, Demucs, Qwen-VL và VieNeu-TTS. *(Ghi nhận 18/12/2026)*
+
 <a id="benchmark"></a>
 
 ## Benchmark, nghiên cứu và tài nguyên hỗ trợ
@@ -197,3 +207,4 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [quangpnhe17/speech-ai-lab-v3](https://github.com/quangpnhe17/speech-ai-lab-v3) — Phòng thí nghiệm nghiên cứu và benchmark chuyển giọng nói tiếng Việt thành chữ. *(Ghi nhận 15/12/2026)*
 - [TanKhoiTV/kavi-benchmark](https://github.com/TanKhoiTV/kavi-benchmark) — Bộ khung benchmark và kết quả công bố cho dịch giọng nói Việt–Anh hoàn toàn offline trên thiết bị Snapdragon 8 Gen 2 (VAD → ASR → dịch máy → TTS). *(Ghi nhận 16/12/2026)*
 - [BigBearUH/phowhisper-models](https://github.com/BigBearUH/phowhisper-models) — Mô hình PhoWhisper của VinAI chuyển sang định dạng ggml cho whisper.cpp, giấy phép BSD-3-Clause. *(Ghi nhận 17/12/2026)*
+- [vectornguyen76/awesome-voice-agents](https://github.com/vectornguyen76/awesome-voice-agents) — Danh sách chọn lọc framework, mô hình và công cụ mã nguồn mở xây dựng trợ lý giọng nói AI (STT, TTS, thoại hai chiều, điện thoại, ESP32, robot), kiểm tra hằng tuần, có mục tiếng Việt. *(Ghi nhận 18/12/2026)*
