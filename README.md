@@ -2,8 +2,8 @@
 
 Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR, TTS và STT/ASR, được tổng hợp từ bản tin GitHub hằng ngày bắt đầu ngày 24/11/2026.
 
-- **Cập nhật lần cuối:** 19/12/2026
-- **Tổng số:** 161 repo
+- **Cập nhật lần cuối:** 20/12/2026
+- **Tổng số:** 170 repo
 
 ## Quy ước phân loại
 
@@ -15,11 +15,11 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 ## Mục lục
 
-- [OCR — Nhận dạng chữ](#ocr) — 39 repo
+- [OCR — Nhận dạng chữ](#ocr) — 41 repo
 - [TTS — Chuyển chữ thành giọng nói](#tts) — 34 repo
-- [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 23 repo
-- [Kết hợp / đa năng](#ket-hop) — 53 repo
-- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 12 repo
+- [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 24 repo
+- [Kết hợp / đa năng](#ket-hop) — 56 repo
+- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 15 repo
 
 <a id="ocr"></a>
 
@@ -67,6 +67,9 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [Marx477/QuetTaiLieu](https://github.com/Marx477/QuetTaiLieu) — Quét tài liệu Android với OCR tiếng Việt chạy trên máy, fork từ OpenScan (Apache-2.0). *(Ghi nhận 19/12/2026)*
 - [NamAnh-dev/fakebill](https://github.com/NamAnh-dev/fakebill) — Kiểm tra biên lai chuyển khoản giả: OCR tiếng Việt, đọc số tiền bằng chữ, kiểm tra mã CRC của VietQR, đối chiếu nhất quán và phân tích mức lỗi nén ảnh (ELA). *(Ghi nhận 19/12/2026)*
 - [QuangNew/VietOCR_Handwriting](https://github.com/QuangNew/VietOCR_Handwriting) — Hệ thống OCR chữ viết tay tiếng Việt đầu-cuối, có tùy chọn sửa lỗi bằng BARTpho, ứng dụng Windows/Android, cổng Raspberry Pi và trang quản trị web. *(Ghi nhận 19/12/2026)*
+
+- [Marx477/QuetTaiLieu-iOS](https://github.com/Marx477/QuetTaiLieu-iOS) — Quét tài liệu iOS native bằng VisionKit, OCR tiếng Việt bằng Vision, xuất PDF A4. *(Ghi nhận 20/12/2026)*
+- [tuanbe27/pdf-tools-desktop](https://github.com/tuanbe27/pdf-tools-desktop) — Công cụ PDF trên Windows kèm phòng thí nghiệm OCR tiếng Việt chạy offline. *(Ghi nhận 20/12/2026)*
 
 <a id="tts"></a>
 
@@ -139,6 +142,8 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 - [nguyenthanhnam14112-wq/ViSlim](https://github.com/nguyenthanhnam14112-wq/ViSlim) — ASR tiếng Việt đa phương ngữ chạy offline, ưu tiên riêng tư: nén mô hình 967 MB xuống 137,6 MB ONNX 4-bit, WER 9,89%, kèm ứng dụng Flutter. *(Ghi nhận 18/12/2026)*
 
+- [TBHNhien/voice-bridge](https://github.com/TBHNhien/voice-bridge) — Ứng dụng web chuyển giọng nói thành chữ song ngữ Việt–Anh bằng Faster-Whisper chạy local, tùy chọn API Groq/Gemini. *(Ghi nhận 20/12/2026)*
+
 <a id="ket-hop"></a>
 
 ## Kết hợp / đa năng
@@ -202,6 +207,10 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [subelips/avdub-pipeline](https://github.com/subelips/avdub-pipeline) — Quy trình 3 giai đoạn tự động bản địa hóa và lồng tiếng video bằng Whisper, Demucs, Qwen-VL và VieNeu-TTS. *(Ghi nhận 18/12/2026)*
 - [Nhwt666/Yomira](https://github.com/Nhwt666/Yomira) — Tiện ích trình duyệt dịch truyện tranh có ngữ cảnh: dò chữ bằng PP-OCRv5 chạy local trên WebGPU/WASM, bộ nhớ dòng thời gian 4 lớp và dán chữ che khung thông minh; có chủ đề tiếng Việt. *(Ghi nhận 19/12/2026)*
 
+- [mthangtr/cabin](https://github.com/mthangtr/cabin) — Tiện ích Chrome lồng tiếng Việt cho video YouTube tiếng Anh bằng VieNeu-TTS chạy local, phát đồng bộ và dịch qua Codex CLI hoặc Claude Code. *(Ghi nhận 20/12/2026)*
+- [vanthuonghi/avatar-vietvoice-auto](https://github.com/vanthuonghi/avatar-vietvoice-auto) — Sinh video avatar 2D nhép miệng kèm giọng Việt bằng VietVoice-TTS trên CPU ONNX, tự động trên GitHub Actions. *(Ghi nhận 20/12/2026)*
+- [hotamago/islet](https://github.com/hotamago/islet) — Trợ lý giọng nói dạng đảo động cho GNOME Shell: daemon Rust với từ đánh thức, ASR và lệnh tiếng Việt, kèm phiên Claude Code. *(Ghi nhận 20/12/2026)*
+
 <a id="benchmark"></a>
 
 ## Benchmark, nghiên cứu và tài nguyên hỗ trợ
@@ -218,3 +227,6 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [7inh/vietnamese-tts-compare](https://github.com/7inh/vietnamese-tts-compare) — So sánh giọng TTS tiếng Việt F5-TTS, VieNeu, ZeroTTS và Edge TTS trên cùng một đoạn văn, kèm tỷ lệ từ sai khi nghe lại. *(Ghi nhận 19/12/2026)*
 - [tuandung222/modern-tts-lectures-winter-2026](https://github.com/tuandung222/modern-tts-lectures-winter-2026) — Khóa học thực hành TTS 20 bài giảng kèm notebook Colab chạy sẵn, từ phổ mel tới mô hình ngôn ngữ codec, nhân bản giọng và phát trực tuyến (Anh + Việt). *(Ghi nhận 19/12/2026)*
 - [tuandung222/modern-asr-lectures-winter-2026](https://github.com/tuandung222/modern-asr-lectures-winter-2026) — Khóa học ASR hiện đại từ nguyên lý đầu tiên tới kỹ thuật mới nhất 2026: CTC, transducer, mô hình ngôn ngữ giọng nói, phát trực tuyến và lượng tử hóa (Anh + Việt). *(Ghi nhận 19/12/2026)*
+- [tuandung222/awesome-vietnamese-tts](https://github.com/tuandung222/awesome-vietnamese-tts) — Danh sách chọn lọc hướng nghiên cứu về dữ liệu, benchmark, bài báo, mô hình và công cụ TTS tiếng Việt. *(Ghi nhận 20/12/2026)*
+- [tuandung222/awesome-vietnamese-asr](https://github.com/tuandung222/awesome-vietnamese-asr) — Danh sách chọn lọc hướng nghiên cứu về dữ liệu, benchmark, bài báo, mô hình và công cụ ASR tiếng Việt. *(Ghi nhận 20/12/2026)*
+- [QuocBao2106/ASR-HMM-DNN-vs-Whisper](https://github.com/QuocBao2106/ASR-HMM-DNN-vs-Whisper) — So sánh Vosk (lai HMM/DNN) với Faster-Whisper (ASR đầu-cuối) trên bộ dữ liệu lệnh tiếng Việt nhỏ. *(Ghi nhận 20/12/2026)*
