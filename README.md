@@ -2,8 +2,8 @@
 
 Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR, TTS và STT/ASR, được tổng hợp từ bản tin GitHub hằng ngày bắt đầu ngày 24/11/2026.
 
-- **Cập nhật lần cuối:** 20/12/2026
-- **Tổng số:** 170 repo
+- **Cập nhật lần cuối:** 21/12/2026
+- **Tổng số:** 175 repo
 
 ## Quy ước phân loại
 
@@ -18,8 +18,8 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [OCR — Nhận dạng chữ](#ocr) — 41 repo
 - [TTS — Chuyển chữ thành giọng nói](#tts) — 34 repo
 - [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 24 repo
-- [Kết hợp / đa năng](#ket-hop) — 56 repo
-- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 15 repo
+- [Kết hợp / đa năng](#ket-hop) — 59 repo
+- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 17 repo
 
 <a id="ocr"></a>
 
@@ -211,6 +211,10 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [vanthuonghi/avatar-vietvoice-auto](https://github.com/vanthuonghi/avatar-vietvoice-auto) — Sinh video avatar 2D nhép miệng kèm giọng Việt bằng VietVoice-TTS trên CPU ONNX, tự động trên GitHub Actions. *(Ghi nhận 20/12/2026)*
 - [hotamago/islet](https://github.com/hotamago/islet) — Trợ lý giọng nói dạng đảo động cho GNOME Shell: daemon Rust với từ đánh thức, ASR và lệnh tiếng Việt, kèm phiên Claude Code. *(Ghi nhận 20/12/2026)*
 
+- [dex593/manga-skills](https://github.com/dex593/manga-skills) — Hai Agent Skill cho OCR, dịch và kiểm tra manga Nhật–Việt và Anh–Việt, cài bằng npx skills. *(Ghi nhận 21/12/2026)*
+- [QuocAnhtapcode/vietsub-local](https://github.com/QuocAnhtapcode/vietsub-local) — Dịch phụ đề phim Nhật và Anh sang tiếng Việt, chạy hoàn toàn trên máy. *(Ghi nhận 21/12/2026)*
+- [hieutrangoc-boop/gemma4-viet-tutor](https://github.com/hieutrangoc-boop/gemma4-viet-tutor) — Gia sư tiếng Anh cho người Việt có giọng nói, dùng Ollama, Gemma 4 và TTS nơ-ron song ngữ. *(Ghi nhận 21/12/2026)*
+
 <a id="benchmark"></a>
 
 ## Benchmark, nghiên cứu và tài nguyên hỗ trợ
@@ -230,3 +234,5 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [tuandung222/awesome-vietnamese-tts](https://github.com/tuandung222/awesome-vietnamese-tts) — Danh sách chọn lọc hướng nghiên cứu về dữ liệu, benchmark, bài báo, mô hình và công cụ TTS tiếng Việt. *(Ghi nhận 20/12/2026)*
 - [tuandung222/awesome-vietnamese-asr](https://github.com/tuandung222/awesome-vietnamese-asr) — Danh sách chọn lọc hướng nghiên cứu về dữ liệu, benchmark, bài báo, mô hình và công cụ ASR tiếng Việt. *(Ghi nhận 20/12/2026)*
 - [QuocBao2106/ASR-HMM-DNN-vs-Whisper](https://github.com/QuocBao2106/ASR-HMM-DNN-vs-Whisper) — So sánh Vosk (lai HMM/DNN) với Faster-Whisper (ASR đầu-cuối) trên bộ dữ liệu lệnh tiếng Việt nhỏ. *(Ghi nhận 20/12/2026)*
+- [tuandung222/speech-data-engineering-foundations-winter-2026](https://github.com/tuandung222/speech-data-engineering-foundations-winter-2026) — Bài giảng tiếng Việt về nền tảng kỹ thuật dữ liệu giọng nói cho ASR và TTS: định dạng âm thanh, DuckDB, VAD (dò đoạn có tiếng nói), kiểm tra chất lượng âm thanh, chuẩn hóa văn bản tiếng Việt và chia tập theo người nói. *(Ghi nhận 21/12/2026)*
+- [vuontoithanhcong2020/vietnamese-expressive-speech-benchmark](https://github.com/vuontoithanhcong2020/vietnamese-expressive-speech-benchmark) — Lược đồ đánh giá mở, thang chấm mù 6 trục và bộ công cụ điều khiển ngữ điệu cho tổng hợp giọng nói tiếng Việt biểu cảm. *(Ghi nhận 21/12/2026)*
