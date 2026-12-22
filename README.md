@@ -2,8 +2,8 @@
 
 Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR, TTS và STT/ASR, được tổng hợp từ bản tin GitHub hằng ngày bắt đầu ngày 24/11/2026.
 
-- **Cập nhật lần cuối:** 21/12/2026
-- **Tổng số:** 175 repo
+- **Cập nhật lần cuối:** 22/12/2026
+- **Tổng số:** 183 repo
 
 ## Quy ước phân loại
 
@@ -15,11 +15,11 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 ## Mục lục
 
-- [OCR — Nhận dạng chữ](#ocr) — 41 repo
-- [TTS — Chuyển chữ thành giọng nói](#tts) — 34 repo
+- [OCR — Nhận dạng chữ](#ocr) — 43 repo
+- [TTS — Chuyển chữ thành giọng nói](#tts) — 37 repo
 - [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 24 repo
-- [Kết hợp / đa năng](#ket-hop) — 59 repo
-- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 17 repo
+- [Kết hợp / đa năng](#ket-hop) — 61 repo
+- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 18 repo
 
 <a id="ocr"></a>
 
@@ -71,6 +71,9 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [Marx477/QuetTaiLieu-iOS](https://github.com/Marx477/QuetTaiLieu-iOS) — Quét tài liệu iOS native bằng VisionKit, OCR tiếng Việt bằng Vision, xuất PDF A4. *(Ghi nhận 20/12/2026)*
 - [tuanbe27/pdf-tools-desktop](https://github.com/tuanbe27/pdf-tools-desktop) — Công cụ PDF trên Windows kèm phòng thí nghiệm OCR tiếng Việt chạy offline. *(Ghi nhận 20/12/2026)*
 
+- [cuongnm221094-a11y/DocScanPro](https://github.com/cuongnm221094-a11y/DocScanPro) — Quét tài liệu Android 100% offline: tự căn chỉnh tài liệu bằng AI (DocAligner LCNet-100 ONNX), OCR tiếng Việt và xuất PDF, có APK trong Releases. *(Ghi nhận 22/12/2026)*
+- [teamfuturetime/document-inteligence](https://github.com/teamfuturetime/document-inteligence) — Nền tảng xử lý tài liệu tiếng Việt: OCR chạy local, trích xuất hóa đơn bằng AI, người dùng rà soát và xuất nhiều định dạng, có ứng dụng web và Android. *(Ghi nhận 22/12/2026)*
+
 <a id="tts"></a>
 
 ## TTS — Chuyển chữ thành giọng nói
@@ -110,6 +113,10 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [vuisme/VieNeu-TTS-Rust](https://github.com/vuisme/VieNeu-TTS-Rust) — VieNeu-TTS v3 Turbo viết thuần Rust: TTS tiếng Việt 48 kHz, nhân bản giọng không cần huấn luyện thêm, API HTTP tương thích OpenAI. *(Ghi nhận 19/12/2026)*
 - [DongLaoAI/donglao-tts](https://github.com/DongLaoAI/donglao-tts) — TTS Việt–Anh nhân bản giọng không cần huấn luyện thêm, chuyển ngữ giữa chừng câu, phát trực tuyến thời gian thực; công bố 19 ms tới âm đầu tiên và 87 MiB RAM trên CPU. *(Ghi nhận 19/12/2026)*
 - [DinhVietKhoi/viet-voice](https://github.com/DinhVietKhoi/viet-voice) — Studio TTS tiếng Việt chạy CPU trên máy, 10 giọng Việt, đọc truyện dài và xuất WAV, không cần GPU. *(Ghi nhận 19/12/2026)*
+
+- [vifast-oss/ViFastTts](https://github.com/vifast-oss/ViFastTts) — Giọng đọc tiếng Việt chạy trên CPU bằng ONNX (mô hình âm học + bộ tổng hợp sóng), chạy local ngay trong trình duyệt qua WASM và ONNX Runtime Web. *(Ghi nhận 22/12/2026)*
+- [hauvuvan/OmniVoiceStudio](https://github.com/hauvuvan/OmniVoiceStudio) — Tổng hợp và nhân bản giọng nói AI tiếng Việt cho macOS Apple Silicon. *(Ghi nhận 22/12/2026)*
+- [DungDev1204/LoiKe](https://github.com/DungDev1204/LoiKe) — Lời Kể cho Windows: đọc truyện tiếng Việt và xuất MP3 bằng giọng AI ngoại tuyến hoặc trực tuyến. *(Ghi nhận 22/12/2026)*
 
 <a id="stt-asr"></a>
 
@@ -215,6 +222,9 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [QuocAnhtapcode/vietsub-local](https://github.com/QuocAnhtapcode/vietsub-local) — Dịch phụ đề phim Nhật và Anh sang tiếng Việt, chạy hoàn toàn trên máy. *(Ghi nhận 21/12/2026)*
 - [hieutrangoc-boop/gemma4-viet-tutor](https://github.com/hieutrangoc-boop/gemma4-viet-tutor) — Gia sư tiếng Anh cho người Việt có giọng nói, dùng Ollama, Gemma 4 và TTS nơ-ron song ngữ. *(Ghi nhận 21/12/2026)*
 
+- [DuyAlpha3008/discord-voice-studio](https://github.com/DuyAlpha3008/discord-voice-studio) — Bot giọng nói AI tiếng Việt trên Discord chạy local kèm web studio: faster-whisper, VieNeu-TTS và Ollama/Gemini. *(Ghi nhận 22/12/2026)*
+- [ngothientoan3004-star/pdf-for-claude](https://github.com/ngothientoan3004-star/pdf-for-claude) — Bộ công cụ PDF tiếng Việt chạy ngay trong trình duyệt (sửa, ghép, nén, chuyển đổi, xoay, cắt trang và nhận dạng chữ), file không tải lên máy chủ, kèm plugin cho Claude. *(Ghi nhận 22/12/2026)*
+
 <a id="benchmark"></a>
 
 ## Benchmark, nghiên cứu và tài nguyên hỗ trợ
@@ -236,3 +246,4 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [QuocBao2106/ASR-HMM-DNN-vs-Whisper](https://github.com/QuocBao2106/ASR-HMM-DNN-vs-Whisper) — So sánh Vosk (lai HMM/DNN) với Faster-Whisper (ASR đầu-cuối) trên bộ dữ liệu lệnh tiếng Việt nhỏ. *(Ghi nhận 20/12/2026)*
 - [tuandung222/speech-data-engineering-foundations-winter-2026](https://github.com/tuandung222/speech-data-engineering-foundations-winter-2026) — Bài giảng tiếng Việt về nền tảng kỹ thuật dữ liệu giọng nói cho ASR và TTS: định dạng âm thanh, DuckDB, VAD (dò đoạn có tiếng nói), kiểm tra chất lượng âm thanh, chuẩn hóa văn bản tiếng Việt và chia tập theo người nói. *(Ghi nhận 21/12/2026)*
 - [vuontoithanhcong2020/vietnamese-expressive-speech-benchmark](https://github.com/vuontoithanhcong2020/vietnamese-expressive-speech-benchmark) — Lược đồ đánh giá mở, thang chấm mù 6 trục và bộ công cụ điều khiển ngữ điệu cho tổng hợp giọng nói tiếng Việt biểu cảm. *(Ghi nhận 21/12/2026)*
+- [vuontoithanhcong2020/vietnamese-prosody-script-kit](https://github.com/vuontoithanhcong2020/vietnamese-prosody-script-kit) — Bộ công cụ Python và JS không phụ thuộc ngoài cho TTS tiếng Việt: làm sạch Unicode NFC, ước lượng thời gian đọc, gợi ý ngắt hơi, kiểm tra 6 thanh điệu và chia đoạn cho TTS. *(Ghi nhận 22/12/2026)*
