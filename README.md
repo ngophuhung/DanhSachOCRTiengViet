@@ -2,8 +2,8 @@
 
 Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR, TTS và STT/ASR, được tổng hợp từ bản tin GitHub hằng ngày bắt đầu ngày 24/11/2026.
 
-- **Cập nhật lần cuối:** 22/12/2026
-- **Tổng số:** 183 repo
+- **Cập nhật lần cuối:** 23/12/2026
+- **Tổng số:** 191 repo
 
 ## Quy ước phân loại
 
@@ -15,11 +15,11 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 ## Mục lục
 
-- [OCR — Nhận dạng chữ](#ocr) — 43 repo
+- [OCR — Nhận dạng chữ](#ocr) — 47 repo
 - [TTS — Chuyển chữ thành giọng nói](#tts) — 37 repo
 - [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 24 repo
-- [Kết hợp / đa năng](#ket-hop) — 61 repo
-- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 18 repo
+- [Kết hợp / đa năng](#ket-hop) — 63 repo
+- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 20 repo
 
 <a id="ocr"></a>
 
@@ -73,6 +73,11 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 - [cuongnm221094-a11y/DocScanPro](https://github.com/cuongnm221094-a11y/DocScanPro) — Quét tài liệu Android 100% offline: tự căn chỉnh tài liệu bằng AI (DocAligner LCNet-100 ONNX), OCR tiếng Việt và xuất PDF, có APK trong Releases. *(Ghi nhận 22/12/2026)*
 - [teamfuturetime/document-inteligence](https://github.com/teamfuturetime/document-inteligence) — Nền tảng xử lý tài liệu tiếng Việt: OCR chạy local, trích xuất hóa đơn bằng AI, người dùng rà soát và xuất nhiều định dạng, có ứng dụng web và Android. *(Ghi nhận 22/12/2026)*
+
+- [thanhnndev/click-to-do-linux](https://github.com/thanhnndev/click-to-do-linux) — Click to Do cho Linux: phím tắt đóng băng màn hình, bấm vào chữ (OCR tiếng Việt chính xác), liên kết và mã QR để sao chép, che vùng hoặc lấy màu. *(Ghi nhận 23/12/2026)*
+- [phucth2309/VNOCR](https://github.com/phucth2309/VNOCR) — OCR sách tiếng Việt kèm sửa chính tả, kết hợp PaddleOCRv6, VietOCR và DeepSeek. *(Ghi nhận 23/12/2026)*
+- [tranlynhathao/VN-Receipt-Extraction](https://github.com/tranlynhathao/VN-Receipt-Extraction) — Đọc người bán, địa chỉ, ngày giờ và tổng tiền từ ảnh hóa đơn tiếng Việt, khoanh vị trí từng giá trị trên ảnh; pipeline OCR hai giai đoạn bằng mô hình mở. *(Ghi nhận 23/12/2026)*
+- [hoaitruan/waler-21](https://github.com/hoaitruan/waler-21) — Chụp màn hình và OCR tiếng Việt offline siêu nhẹ (mô hình ONNX FP16 6,26 MB), ghim ảnh lên màn hình. *(Ghi nhận 23/12/2026)*
 
 <a id="tts"></a>
 
@@ -225,6 +230,9 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [DuyAlpha3008/discord-voice-studio](https://github.com/DuyAlpha3008/discord-voice-studio) — Bot giọng nói AI tiếng Việt trên Discord chạy local kèm web studio: faster-whisper, VieNeu-TTS và Ollama/Gemini. *(Ghi nhận 22/12/2026)*
 - [ngothientoan3004-star/pdf-for-claude](https://github.com/ngothientoan3004-star/pdf-for-claude) — Bộ công cụ PDF tiếng Việt chạy ngay trong trình duyệt (sửa, ghép, nén, chuyển đổi, xoay, cắt trang và nhận dạng chữ), file không tải lên máy chủ, kèm plugin cho Claude. *(Ghi nhận 22/12/2026)*
 
+- [Hank62-dev/meetly-ai-poc](https://github.com/Hank62-dev/meetly-ai-poc) — Phòng họp AI thử nghiệm: phụ đề trực tiếp, dịch Việt–Anh và tóm tắt cuộc họp, dựng bằng LiveKit, Gemini, React và .NET. *(Ghi nhận 23/12/2026)*
+- [apase95/OpenInterview](https://github.com/apase95/OpenInterview) — Phỏng vấn AI tiếng Việt thời gian thực theo chuỗi STT, RAG (truy hồi tài liệu để trả lời) và TTS. *(Ghi nhận 23/12/2026)*
+
 <a id="benchmark"></a>
 
 ## Benchmark, nghiên cứu và tài nguyên hỗ trợ
@@ -247,3 +255,5 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [tuandung222/speech-data-engineering-foundations-winter-2026](https://github.com/tuandung222/speech-data-engineering-foundations-winter-2026) — Bài giảng tiếng Việt về nền tảng kỹ thuật dữ liệu giọng nói cho ASR và TTS: định dạng âm thanh, DuckDB, VAD (dò đoạn có tiếng nói), kiểm tra chất lượng âm thanh, chuẩn hóa văn bản tiếng Việt và chia tập theo người nói. *(Ghi nhận 21/12/2026)*
 - [vuontoithanhcong2020/vietnamese-expressive-speech-benchmark](https://github.com/vuontoithanhcong2020/vietnamese-expressive-speech-benchmark) — Lược đồ đánh giá mở, thang chấm mù 6 trục và bộ công cụ điều khiển ngữ điệu cho tổng hợp giọng nói tiếng Việt biểu cảm. *(Ghi nhận 21/12/2026)*
 - [vuontoithanhcong2020/vietnamese-prosody-script-kit](https://github.com/vuontoithanhcong2020/vietnamese-prosody-script-kit) — Bộ công cụ Python và JS không phụ thuộc ngoài cho TTS tiếng Việt: làm sạch Unicode NFC, ước lượng thời gian đọc, gợi ý ngắt hơi, kiểm tra 6 thanh điệu và chia đoạn cho TTS. *(Ghi nhận 22/12/2026)*
+- [balx/vi-tts-bench](https://github.com/balx/vi-tts-bench) — Benchmark mở cho TTS tiếng Việt: cùng câu, cùng giọng nhân bản, chấm bằng Whisper large-v3 có xét dấu thanh. *(Ghi nhận 23/12/2026)*
+- [tuandung222/asr-training-toolkits-winter-2026](https://github.com/tuandung222/asr-training-toolkits-winter-2026) — Giáo trình tiếng Việt và phòng thực hành CPU về bộ công cụ huấn luyện ASR: icefall/k2/lhotse (Zipformer), NVIDIA NeMo (FastConformer-TDT) và WeNet. *(Ghi nhận 23/12/2026)*
