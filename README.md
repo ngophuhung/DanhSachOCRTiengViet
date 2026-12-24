@@ -2,8 +2,8 @@
 
 Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR, TTS và STT/ASR, được tổng hợp từ bản tin GitHub hằng ngày bắt đầu ngày 24/11/2026.
 
-- **Cập nhật lần cuối:** 23/12/2026
-- **Tổng số:** 191 repo
+- **Cập nhật lần cuối:** 24/12/2026
+- **Tổng số:** 197 repo
 
 ## Quy ước phân loại
 
@@ -15,11 +15,11 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 ## Mục lục
 
-- [OCR — Nhận dạng chữ](#ocr) — 47 repo
-- [TTS — Chuyển chữ thành giọng nói](#tts) — 37 repo
+- [OCR — Nhận dạng chữ](#ocr) — 48 repo
+- [TTS — Chuyển chữ thành giọng nói](#tts) — 39 repo
 - [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 24 repo
-- [Kết hợp / đa năng](#ket-hop) — 63 repo
-- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 20 repo
+- [Kết hợp / đa năng](#ket-hop) — 65 repo
+- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 21 repo
 
 <a id="ocr"></a>
 
@@ -79,6 +79,8 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [tranlynhathao/VN-Receipt-Extraction](https://github.com/tranlynhathao/VN-Receipt-Extraction) — Đọc người bán, địa chỉ, ngày giờ và tổng tiền từ ảnh hóa đơn tiếng Việt, khoanh vị trí từng giá trị trên ảnh; pipeline OCR hai giai đoạn bằng mô hình mở. *(Ghi nhận 23/12/2026)*
 - [hoaitruan/waler-21](https://github.com/hoaitruan/waler-21) — Chụp màn hình và OCR tiếng Việt offline siêu nhẹ (mô hình ONNX FP16 6,26 MB), ghim ảnh lên màn hình. *(Ghi nhận 23/12/2026)*
 
+- [conkiubebong/tigr_ocr](https://github.com/conkiubebong/tigr_ocr) — OCR chữ trên màn hình viết thuần bằng ngôn ngữ Tigr, hỗ trợ tiếng Việt và ASCII, chạy trên Windows và Android. *(Ghi nhận 24/12/2026)*
+
 <a id="tts"></a>
 
 ## TTS — Chuyển chữ thành giọng nói
@@ -122,6 +124,9 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [vifast-oss/ViFastTts](https://github.com/vifast-oss/ViFastTts) — Giọng đọc tiếng Việt chạy trên CPU bằng ONNX (mô hình âm học + bộ tổng hợp sóng), chạy local ngay trong trình duyệt qua WASM và ONNX Runtime Web. *(Ghi nhận 22/12/2026)*
 - [hauvuvan/OmniVoiceStudio](https://github.com/hauvuvan/OmniVoiceStudio) — Tổng hợp và nhân bản giọng nói AI tiếng Việt cho macOS Apple Silicon. *(Ghi nhận 22/12/2026)*
 - [DungDev1204/LoiKe](https://github.com/DungDev1204/LoiKe) — Lời Kể cho Windows: đọc truyện tiếng Việt và xuất MP3 bằng giọng AI ngoại tuyến hoặc trực tuyến. *(Ghi nhận 22/12/2026)*
+
+- [thanh-tl/vieneu-nano-rs](https://github.com/thanh-tl/vieneu-nano-rs) — API TTS tiếng Việt viết bằng Rust + ONNX Runtime tối ưu CPU, tương thích OpenAI, xuất MP3, đóng gói Docker, dựa trên VieNeu-TTS v3 Nano. *(Ghi nhận 24/12/2026)*
+- [safari3308/audiobook](https://github.com/safari3308/audiobook) — Studio và trình phát sách nói tự host, dùng dịch vụ VieNeu-TTS để đọc tiếng Việt. *(Ghi nhận 24/12/2026)*
 
 <a id="stt-asr"></a>
 
@@ -233,6 +238,9 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [Hank62-dev/meetly-ai-poc](https://github.com/Hank62-dev/meetly-ai-poc) — Phòng họp AI thử nghiệm: phụ đề trực tiếp, dịch Việt–Anh và tóm tắt cuộc họp, dựng bằng LiveKit, Gemini, React và .NET. *(Ghi nhận 23/12/2026)*
 - [apase95/OpenInterview](https://github.com/apase95/OpenInterview) — Phỏng vấn AI tiếng Việt thời gian thực theo chuỗi STT, RAG (truy hồi tài liệu để trả lời) và TTS. *(Ghi nhận 23/12/2026)*
 
+- [shin-valterra-frontend/GlossLens](https://github.com/shin-valterra-frontend/GlossLens) — Phụ đề và giọng đọc tiếng Việt trực tiếp cho mọi nội dung máy tính phát, chạy local không cần tài khoản. *(Ghi nhận 24/12/2026)*
+- [phamminhdang429/vox-lens](https://github.com/phamminhdang429/vox-lens) — Biến ảnh tiếng Việt thành giọng nói bằng OCR local (RapidOCR + VietOCR) và TTS nơ-ron VieNeu-TTS. *(Ghi nhận 24/12/2026)*
+
 <a id="benchmark"></a>
 
 ## Benchmark, nghiên cứu và tài nguyên hỗ trợ
@@ -257,3 +265,4 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [vuontoithanhcong2020/vietnamese-prosody-script-kit](https://github.com/vuontoithanhcong2020/vietnamese-prosody-script-kit) — Bộ công cụ Python và JS không phụ thuộc ngoài cho TTS tiếng Việt: làm sạch Unicode NFC, ước lượng thời gian đọc, gợi ý ngắt hơi, kiểm tra 6 thanh điệu và chia đoạn cho TTS. *(Ghi nhận 22/12/2026)*
 - [balx/vi-tts-bench](https://github.com/balx/vi-tts-bench) — Benchmark mở cho TTS tiếng Việt: cùng câu, cùng giọng nhân bản, chấm bằng Whisper large-v3 có xét dấu thanh. *(Ghi nhận 23/12/2026)*
 - [tuandung222/asr-training-toolkits-winter-2026](https://github.com/tuandung222/asr-training-toolkits-winter-2026) — Giáo trình tiếng Việt và phòng thực hành CPU về bộ công cụ huấn luyện ASR: icefall/k2/lhotse (Zipformer), NVIDIA NeMo (FastConformer-TDT) và WeNet. *(Ghi nhận 23/12/2026)*
+- [tuandung222/asr-benchmarking-and-review-winter-2026](https://github.com/tuandung222/asr-benchmarking-and-review-winter-2026) — Giáo trình tiếng Việt và phòng thực hành CPU về benchmark ASR offline/streaming và rà soát báo cáo: WER/CER, kiểm định thống kê, độ trễ và cổng ký duyệt tự động. *(Ghi nhận 24/12/2026)*
