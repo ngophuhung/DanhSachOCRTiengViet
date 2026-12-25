@@ -2,8 +2,8 @@
 
 Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR, TTS và STT/ASR, được tổng hợp từ bản tin GitHub hằng ngày bắt đầu ngày 24/11/2026.
 
-- **Cập nhật lần cuối:** 24/12/2026
-- **Tổng số:** 197 repo
+- **Cập nhật lần cuối:** 25/12/2026
+- **Tổng số:** 205 repo
 
 ## Quy ước phân loại
 
@@ -15,11 +15,11 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 ## Mục lục
 
-- [OCR — Nhận dạng chữ](#ocr) — 48 repo
-- [TTS — Chuyển chữ thành giọng nói](#tts) — 39 repo
+- [OCR — Nhận dạng chữ](#ocr) — 49 repo
+- [TTS — Chuyển chữ thành giọng nói](#tts) — 41 repo
 - [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 24 repo
-- [Kết hợp / đa năng](#ket-hop) — 65 repo
-- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 21 repo
+- [Kết hợp / đa năng](#ket-hop) — 67 repo
+- [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 24 repo
 
 <a id="ocr"></a>
 
@@ -81,6 +81,7 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 - [conkiubebong/tigr_ocr](https://github.com/conkiubebong/tigr_ocr) — OCR chữ trên màn hình viết thuần bằng ngôn ngữ Tigr, hỗ trợ tiếng Việt và ASCII, chạy trên Windows và Android. *(Ghi nhận 24/12/2026)*
 
+- [wwm100107-creator/quet-chu](https://github.com/wwm100107-creator/quet-chu) — Biến ảnh chụp trang sách thành Word, PDF, văn bản; chạy ngay trên máy, tự ghép hình chụp gần; Windows, Linux, macOS. *(Ghi nhận 25/12/2026)*
 <a id="tts"></a>
 
 ## TTS — Chuyển chữ thành giọng nói
@@ -128,6 +129,8 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [thanh-tl/vieneu-nano-rs](https://github.com/thanh-tl/vieneu-nano-rs) — API TTS tiếng Việt viết bằng Rust + ONNX Runtime tối ưu CPU, tương thích OpenAI, xuất MP3, đóng gói Docker, dựa trên VieNeu-TTS v3 Nano. *(Ghi nhận 24/12/2026)*
 - [safari3308/audiobook](https://github.com/safari3308/audiobook) — Studio và trình phát sách nói tự host, dùng dịch vụ VieNeu-TTS để đọc tiếng Việt. *(Ghi nhận 24/12/2026)*
 
+- [luongducthangDS/vi-doc2audio](https://github.com/luongducthangDS/vi-doc2audio) — Tài liệu tiếng Việt thành audio đọc chính xác: chuẩn hoá số/ngày/tiền cho TTS, MP3 + phụ đề. *(Ghi nhận 25/12/2026)*
+- [nhatbien/dibinano](https://github.com/nhatbien/dibinano) — Giọng đọc tiếng Việt 1 MB, chạy trên CPU và trình duyệt (ONNX, Apache-2.0). *(Ghi nhận 25/12/2026)*
 <a id="stt-asr"></a>
 
 ## STT/ASR — Chuyển giọng nói thành chữ
@@ -241,6 +244,8 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [shin-valterra-frontend/GlossLens](https://github.com/shin-valterra-frontend/GlossLens) — Phụ đề và giọng đọc tiếng Việt trực tiếp cho mọi nội dung máy tính phát, chạy local không cần tài khoản. *(Ghi nhận 24/12/2026)*
 - [phamminhdang429/vox-lens](https://github.com/phamminhdang429/vox-lens) — Biến ảnh tiếng Việt thành giọng nói bằng OCR local (RapidOCR + VietOCR) và TTS nơ-ron VieNeu-TTS. *(Ghi nhận 24/12/2026)*
 
+- [MTun2212/vi-pdf](https://github.com/MTun2212/vi-pdf) — Trình đọc PDF Windows mã nguồn mở (AGPL-3.0), sửa giữ font 4 tầng, OCR tiếng Việt offline trên CPU và trợ lý AI tùy chọn. *(Ghi nhận 25/12/2026)*
+- [luongducthangDS/vi-subtitle-studio](https://github.com/luongducthangDS/vi-subtitle-studio) — Phụ đề và bản dịch cho video tiếng Việt: ASR có dấu thời gian, cắt cue theo luật đọc, dịch Việt→Anh. *(Ghi nhận 25/12/2026)*
 <a id="benchmark"></a>
 
 ## Benchmark, nghiên cứu và tài nguyên hỗ trợ
@@ -266,3 +271,6 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 - [balx/vi-tts-bench](https://github.com/balx/vi-tts-bench) — Benchmark mở cho TTS tiếng Việt: cùng câu, cùng giọng nhân bản, chấm bằng Whisper large-v3 có xét dấu thanh. *(Ghi nhận 23/12/2026)*
 - [tuandung222/asr-training-toolkits-winter-2026](https://github.com/tuandung222/asr-training-toolkits-winter-2026) — Giáo trình tiếng Việt và phòng thực hành CPU về bộ công cụ huấn luyện ASR: icefall/k2/lhotse (Zipformer), NVIDIA NeMo (FastConformer-TDT) và WeNet. *(Ghi nhận 23/12/2026)*
 - [tuandung222/asr-benchmarking-and-review-winter-2026](https://github.com/tuandung222/asr-benchmarking-and-review-winter-2026) — Giáo trình tiếng Việt và phòng thực hành CPU về benchmark ASR offline/streaming và rà soát báo cáo: WER/CER, kiểm định thống kê, độ trễ và cổng ký duyệt tự động. *(Ghi nhận 24/12/2026)*
+- [giangluu161-cloud/historical-vietnamese-newspaper-ocr](https://github.com/giangluu161-cloud/historical-vietnamese-newspaper-ocr) — Đánh giá OCR báo tiếng Việt lịch sử 1929–1936 bằng Tesseract, PaddleOCR và Qwen-VL, kèm tiền xử lý ảnh, phân tích bố cục và thử nghiệm độ phân giải. *(Ghi nhận 25/12/2026)*
+- [hien078/hnhocean-tts-finetune](https://github.com/hien078/hnhocean-tts-finetune) — Pipeline tinh chỉnh LoRA và toàn phần + lượng tử hóa GGUF Q4_K_M chạy CPU cho TTS tiếng Việt (Qwen2-0.5B + NeuCodec, WER 30,10% → 18,37%). *(Ghi nhận 25/12/2026)*
+- [luongducthangDS/vi-asr-bench](https://github.com/luongducthangDS/vi-asr-bench) — Benchmark độc lập ASR tiếng Việt mở trên CPU: WER/CER có khoảng tin cậy, độ bền nhiễu/tốc độ/8 kHz, web demo. *(Ghi nhận 25/12/2026)*
