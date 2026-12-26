@@ -2,8 +2,8 @@
 
 Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR, TTS và STT/ASR, được tổng hợp từ bản tin GitHub hằng ngày bắt đầu ngày 24/11/2026.
 
-- **Cập nhật lần cuối:** 25/12/2026
-- **Tổng số:** 205 repo
+- **Cập nhật lần cuối:** 26/12/2026
+- **Tổng số:** 213 repo
 
 ## Quy ước phân loại
 
@@ -16,9 +16,9 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 ## Mục lục
 
 - [OCR — Nhận dạng chữ](#ocr) — 49 repo
-- [TTS — Chuyển chữ thành giọng nói](#tts) — 41 repo
-- [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 24 repo
-- [Kết hợp / đa năng](#ket-hop) — 67 repo
+- [TTS — Chuyển chữ thành giọng nói](#tts) — 43 repo
+- [STT/ASR — Chuyển giọng nói thành chữ](#stt-asr) — 25 repo
+- [Kết hợp / đa năng](#ket-hop) — 72 repo
 - [Benchmark, nghiên cứu và tài nguyên hỗ trợ](#benchmark) — 24 repo
 
 <a id="ocr"></a>
@@ -131,6 +131,9 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 
 - [luongducthangDS/vi-doc2audio](https://github.com/luongducthangDS/vi-doc2audio) — Tài liệu tiếng Việt thành audio đọc chính xác: chuẩn hoá số/ngày/tiền cho TTS, MP3 + phụ đề. *(Ghi nhận 25/12/2026)*
 - [nhatbien/dibinano](https://github.com/nhatbien/dibinano) — Giọng đọc tiếng Việt 1 MB, chạy trên CPU và trình duyệt (ONNX, Apache-2.0). *(Ghi nhận 25/12/2026)*
+- [SubeDOD/sao-tts-translator](https://github.com/SubeDOD/sao-tts-translator) — Đọc và dịch phụ đề game/phim theo thời gian thực sang tiếng Việt, 67 giọng offline không cần GPU, phiên âm tên riêng. *(Ghi nhận 26/12/2026)*
+- [duchuynh311/F5TTSVoiceClone](https://github.com/duchuynh311/F5TTSVoiceClone) — Nhân bản giọng tiếng Việt zero-shot offline trên Android bằng F5-TTS chạy ONNX Runtime ARM64. *(Ghi nhận 26/12/2026)*
+
 <a id="stt-asr"></a>
 
 ## STT/ASR — Chuyển giọng nói thành chữ
@@ -163,6 +166,8 @@ Danh sách các repository liên quan đến xử lý tiếng Việt bằng OCR,
 - [nguyenthanhnam14112-wq/ViSlim](https://github.com/nguyenthanhnam14112-wq/ViSlim) — ASR tiếng Việt đa phương ngữ chạy offline, ưu tiên riêng tư: nén mô hình 967 MB xuống 137,6 MB ONNX 4-bit, WER 9,89%, kèm ứng dụng Flutter. *(Ghi nhận 18/12/2026)*
 
 - [TBHNhien/voice-bridge](https://github.com/TBHNhien/voice-bridge) — Ứng dụng web chuyển giọng nói thành chữ song ngữ Việt–Anh bằng Faster-Whisper chạy local, tùy chọn API Groq/Gemini. *(Ghi nhận 20/12/2026)*
+
+- [tranlynhathao/VN-Medical-Speech-Recognition](https://github.com/tranlynhathao/VN-Medical-Speech-Recognition) — Chép lời giọng nói y tế tiếng Việt lẫn tên thuốc tiếng Anh ngay trong trình duyệt, mô hình 450M tham số tinh chỉnh nhãn đã sửa, lưu 4-bit. *(Ghi nhận 26/12/2026)*
 
 <a id="ket-hop"></a>
 
@@ -246,6 +251,12 @@ Nhóm này gồm các repo kết hợp nhiều chức năng như OCR + dịch, S
 
 - [MTun2212/vi-pdf](https://github.com/MTun2212/vi-pdf) — Trình đọc PDF Windows mã nguồn mở (AGPL-3.0), sửa giữ font 4 tầng, OCR tiếng Việt offline trên CPU và trợ lý AI tùy chọn. *(Ghi nhận 25/12/2026)*
 - [luongducthangDS/vi-subtitle-studio](https://github.com/luongducthangDS/vi-subtitle-studio) — Phụ đề và bản dịch cho video tiếng Việt: ASR có dấu thời gian, cắt cue theo luật đọc, dịch Việt→Anh. *(Ghi nhận 25/12/2026)*
+- [vuminhieu/speech-bee](https://github.com/vuminhieu/speech-bee) — Ứng dụng Windows tiếng Việt chạy ngay trên máy: đọc văn bản thành giọng nói, tạo giọng riêng từ bản ghi, chép lời âm thanh, lồng tiếng và làm phụ đề Việt cho video tiếng Anh. *(Ghi nhận 26/12/2026)*
+- [viettranx/emree-app](https://github.com/viettranx/emree-app) — AI chạy ngay trên máy tính cá nhân (chat, dịch, biên bản họp, báo cáo) có OCR, chép lời và đọc thành giọng nói, chủ đề tiếng Việt. *(Ghi nhận 26/12/2026)*
+- [dungnvps/douyin-rednote-downloader](https://github.com/dungnvps/douyin-rednote-downloader) — Studio Windows tải video Douyin/Xiaohongshu không watermark, trích phụ đề bằng OCR/Whisper, tách người nói và lồng tiếng Việt bằng VieNeu-TTS. *(Ghi nhận 26/12/2026)*
+- [foxmoonmc5-ux/kinh-dich-ai](https://github.com/foxmoonmc5-ux/kinh-dich-ai) — Web quét chữ từ ảnh (OCR) và dịch trực tiếp Trung/Hàn/Nhật sang tiếng Việt và tiếng Anh. *(Ghi nhận 26/12/2026)*
+- [phuongnt/ClipVault](https://github.com/phuongnt/ClipVault) — Quản lý clipboard Windows bằng Rust/Slint: tìm kiếm tiếng Việt, đoạn mẫu, OCR, hàng đợi dán và AI local hoặc đám mây tùy chọn. *(Ghi nhận 26/12/2026)*
+
 <a id="benchmark"></a>
 
 ## Benchmark, nghiên cứu và tài nguyên hỗ trợ
